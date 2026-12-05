@@ -1,7 +1,7 @@
 /* Islamic World Pro — polish layer: scroll progress, header state, hero light,
    below-the-fold reveal and card tilt. Content is never hidden for crawlers or
    no-JS visitors: only elements below the first screen are faded, and only
-   after this script runs. © 2026 Aurevia Solution. All rights reserved. */
+   after this script runs. © 2026 UsamaBuilds. All rights reserved. */
 (function () {
   'use strict';
   var d = document, w = window;

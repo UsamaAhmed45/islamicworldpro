@@ -1,4 +1,4 @@
-/* Islamic World Pro — azkar, duas & tasbih. © 2026 Aurevia Solution. All rights reserved. */
+/* Islamic World Pro — azkar, duas & tasbih. © 2026 UsamaBuilds. All rights reserved. */
 (function () {
   'use strict';
   var IWP = window.IWP;

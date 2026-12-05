@@ -1,4 +1,4 @@
-/* Islamic World Pro — prayer times & qibla. © 2026 Aurevia Solution. All rights reserved.
+/* Islamic World Pro — prayer times & qibla. © 2026 UsamaBuilds. All rights reserved.
    Astronomical calculation runs entirely in the browser; no location leaves the device
    except for the optional city search (Open-Meteo) and place name lookup (BigDataCloud). */
 (function (global) {

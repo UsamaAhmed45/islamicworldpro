@@ -41,7 +41,7 @@ def page(a):
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": a['title'], "description": a['desc'],
          "datePublished": DATE, "dateModified": DATE, "inLanguage": "en",
-         "author": {"@type": "Organization", "name": "Aurevia Solution", "url": f"{BASE}/about"},
+         "author": {"@type": "Organization", "name": "UsamaBuilds", "url": f"{BASE}/about"},
          "publisher": {"@type": "Organization", "name": "Islamic World Pro",
                        "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/img/brand/logo-512.png"}},
          "image": f"{BASE}/assets/img/video-poster.webp", "mainEntityOfPage": url,
@@ -69,7 +69,7 @@ def page(a):
     <nav class="crumbs crumbs-light" aria-label="Breadcrumb" style="margin-bottom:18px;"><a href="/">Home</a><span class="sep">/</span><a href="/blog">Guides</a><span class="sep">/</span><span aria-current="page">{e(a["tag"])}</span></nav>
     <span class="eyebrow">{e(a["tag"])}</span>
     <h1 style="margin-top:14px;">{e(a["title"])}</h1>
-    <div class="article-meta"><span>Islamic World Pro</span><span>·</span><span>Aurevia Solution</span><span>·</span><time datetime="{DATE}">29 September 2026</time><span>·</span><span>{a["minutes"]} min read</span></div>
+    <div class="article-meta"><span>Islamic World Pro</span><span>·</span><span>UsamaBuilds</span><span>·</span><time datetime="{DATE}">29 September 2026</time><span>·</span><span>{a["minutes"]} min read</span></div>
     <div class="article-body" style="margin-top:30px;">
       <p class="article-lead">{e(a["lead"])}</p>
 {a["body"].strip()}

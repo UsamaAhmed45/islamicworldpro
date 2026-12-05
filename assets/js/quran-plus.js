@@ -1,6 +1,6 @@
 /* Islamic World Pro — Qur'an reading comfort: resume, recent, bookmarks panel,
    mobile reading dock. Works with quran-core.js / quran-reader.js / quran-hub.js.
-   Everything stays in this browser (localStorage). © 2026 Aurevia Solution. */
+   Everything stays in this browser (localStorage). © 2026 UsamaBuilds. */
 (function () {
   'use strict';
   var IWP = window.IWP, Q = window.QCORE, META = window.QMETA;

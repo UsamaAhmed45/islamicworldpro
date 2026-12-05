@@ -1,4 +1,4 @@
-/* Islamic World Pro — homepage prayer-times widget. © 2026 Aurevia Solution. All rights reserved.
+/* Islamic World Pro — homepage prayer-times widget. © 2026 UsamaBuilds. All rights reserved.
    Uses the same PTENGINE + saved location as the full /prayer-times page,
    so a location set on one carries over to the other. */
 (function () {

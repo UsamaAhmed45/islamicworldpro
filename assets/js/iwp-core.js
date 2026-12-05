@@ -1,4 +1,4 @@
-/* Islamic World Pro — shared helpers. © 2026 Aurevia Solution. All rights reserved. */
+/* Islamic World Pro — shared helpers. © 2026 UsamaBuilds. All rights reserved. */
 (function () {
   'use strict';
   var IWP = window.IWP = window.IWP || {};

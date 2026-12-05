@@ -1,4 +1,4 @@
-/* Islamic World Pro — offline cache. © 2026 Aurevia Solution. All rights reserved.
+/* Islamic World Pro — offline cache. © 2026 UsamaBuilds. All rights reserved.
    Pages: network-first (always fresh after a deploy, cached copy only when offline).
    Assets: stale-while-revalidate (fast, and refreshed in the background). */
 const CACHE = 'iwp-v18';

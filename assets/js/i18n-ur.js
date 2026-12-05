@@ -1,5 +1,5 @@
 /* Islamic World Pro — Urdu interface strings for the main pages (loaded only when اردو is chosen).
-   © 2026 Aurevia Solution. All rights reserved. */
+   © 2026 UsamaBuilds. All rights reserved. */
 window.IWP_UR_MORE = {
   /* ---------------------------------------------------------------- home */
   'Download Islamic World Pro': 'اسلامک ورلڈ پرو ڈاؤن لوڈ کریں',
@@ -65,7 +65,7 @@ window.IWP_UR_MORE = {
   'Calm by design': 'سکون، ڈیزائن سے', 'No clutter, no aggressive notifications — just what you came to read.': 'نہ بے ترتیبی، نہ پریشان کن نوٹیفکیشنز — صرف وہ جو آپ پڑھنے آئے ہیں۔',
   'Built for everyone': 'سب کے لیے', "From a first-time reader of the Qur'an to someone preparing for Hajj, the app meets you where you are.": 'قرآن پہلی بار پڑھنے والے سے لے کر حج کی تیاری کرنے والے تک، ایپ ہر ایک کی ضرورت پوری کرتی ہے۔',
   'Contact the team': 'ٹیم سے رابطہ کریں', "Have feedback, a correction, or a feature request? We'd like to hear it.": 'کوئی رائے، تصحیح یا نئی سہولت کی درخواست ہے؟ ہم ضرور سننا چاہیں گے۔',
-  'Aurevia Solution': 'اوریویا سلوشن', 'Report a content correction': 'مواد کی تصحیح بتائیں',
+  'UsamaBuilds': 'اسامہ بلڈز', 'Report a content correction': 'مواد کی تصحیح بتائیں',
   'If you notice an error in a translation, tafseer reference, or dua transliteration, please let us know via email with the page and verse/hadith reference — we review corrections quickly.': 'اگر آپ کو کسی ترجمے، تفسیر کے حوالے یا دعا کے تلفظ میں غلطی نظر آئے تو صفحہ اور آیت/حدیث کے حوالے کے ساتھ ای میل کریں — ہم تصحیحات جلد دیکھتے ہیں۔',
   'Everything you need to know about using Islamic World Pro.': 'اسلامک ورلڈ پرو استعمال کرنے کے بارے میں ہر ضروری بات۔',
   'Frequently asked questions': 'عام سوالات',
@@ -247,7 +247,7 @@ window.IWP_UR_MORE = {
   'No account, no login required': 'نہ اکاؤنٹ، نہ لاگ اِن',
   'Open the app and start using it. There is no sign-up, no email, no phone number and no password to create.': 'ایپ کھولیں اور استعمال شروع کریں۔ نہ سائن اپ، نہ ای میل، نہ فون نمبر، نہ پاس ورڈ۔',
   'Free forever on Android': 'اینڈرائیڈ پر ہمیشہ مفت',
-  'The whole app is free to install and use, published by Aurevia Solution on Google Play as com.aurevia.islamicworld.': 'پوری ایپ انسٹال اور استعمال کے لیے مفت ہے، اوریویا سلوشن کی جانب سے گوگل پلے پر com.aurevia.islamicworld کے نام سے شائع۔',
+  'The whole app is free to install and use, published by UsamaBuilds on Google Play as com.aurevia.islamicworld.': 'پوری ایپ انسٹال اور استعمال کے لیے مفت ہے، اسامہ بلڈز کی جانب سے گوگل پلے پر com.aurevia.islamicworld کے نام سے شائع۔',
   'Home & lock screen widgets': 'ہوم اور لاک اسکرین ویجٹس',
   "Prayer times with a live countdown, today's Hifz plan and streak, the Ayah of the day and the Hijri date — on your home screen, and the lock screen where Android supports it.": 'لائیو کاؤنٹ ڈاؤن کے ساتھ نماز کے اوقات، آج کا حفظ منصوبہ اور تسلسل، آج کی آیت اور ہجری تاریخ — آپ کی ہوم اسکرین پر، اور جہاں ممکن ہو لاک اسکرین پر۔',
   'Widget gallery inside the app': 'ایپ میں ویجٹ گیلری', 'See every widget with your own live data before you add it, then place it with one tap.': 'ہر ویجٹ اپنے لائیو ڈیٹا کے ساتھ پہلے دیکھیں، پھر ایک ٹیپ سے لگائیں۔',
@@ -413,6 +413,6 @@ window.IWP_UR_MORE = {
 
 /* whole paragraphs that contain links / bold names: full Urdu HTML, keyed by the English text */
 window.IWP_UR_HTML = {
-  "Islamic World Pro was built by Aurevia Solution with one goal: bring the Qur'an, Azkar, Hadith, prayer times and Hajj & Umrah guidance into a single, uncluttered place — so opening the app feels like a moment of calm, not another notification to manage.":
-    'اسلامک ورلڈ پرو <strong>اوریویا سلوشن</strong> نے ایک مقصد کے ساتھ بنائی: قرآن، اذکار، حدیث، نماز کے اوقات اور حج و عمرہ کی رہنمائی کو ایک صاف ستھری جگہ پر جمع کرنا — تاکہ ایپ کھولنا سکون کا لمحہ ہو، ایک اور نوٹیفکیشن نہیں۔'
+  "Islamic World Pro was built by UsamaBuilds with one goal: bring the Qur'an, Azkar, Hadith, prayer times and Hajj & Umrah guidance into a single, uncluttered place — so opening the app feels like a moment of calm, not another notification to manage.":
+    'اسلامک ورلڈ پرو <strong>اسامہ بلڈز</strong> نے ایک مقصد کے ساتھ بنائی: قرآن، اذکار، حدیث، نماز کے اوقات اور حج و عمرہ کی رہنمائی کو ایک صاف ستھری جگہ پر جمع کرنا — تاکہ ایپ کھولنا سکون کا لمحہ ہو، ایک اور نوٹیفکیشن نہیں۔'
 };

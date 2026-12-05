@@ -2,7 +2,7 @@
    Themes: classic (default) · night · light · sky · terracotta
    Languages: English · اردو (interface text; Qur'an/Hadith pages keep their own
    translation toggles). Saved in this browser only.
-   © 2026 Aurevia Solution. All rights reserved. */
+   © 2026 UsamaBuilds. All rights reserved. */
 (function () {
   'use strict';
   var d = document, root = d.documentElement;
@@ -209,7 +209,7 @@
   function loadMore() {
     if (moreLoading) return; moreLoading = true;
     var s = d.createElement('script');
-    s.src = '/assets/js/i18n-ur.js?v=20260930e'; s.async = true;
+    s.src = '/assets/js/i18n-ur.js?v=20260930eu'; s.async = true;
     s.onload = function () {
       var m = window.IWP_UR_MORE || {};
       for (var k in m) if (!UR[k]) UR[k] = m[k];

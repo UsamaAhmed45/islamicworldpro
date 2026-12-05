@@ -1,4 +1,4 @@
-/* Islamic World Pro — Qur'an engine. © 2026 Aurevia Solution. All rights reserved.
+/* Islamic World Pro — Qur'an engine. © 2026 UsamaBuilds. All rights reserved.
    Data: Qur'an text is generated into the pages. Live extras:
    - Recitation: EveryAyah (everyayah.com), fallback Islamic Network CDN
    - Tafseer: spa5k/tafsir_api via jsDelivr

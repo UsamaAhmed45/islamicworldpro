@@ -324,7 +324,7 @@ body='''
 <p>That is the standard Islamic World Pro is built to. You can read exactly what the app does and doesn't collect in our <a href="/privacy">privacy policy</a>.</p>
 
 <h2>How is it free?</h2>
-<p>Islamic World Pro is developed by <a href="/about">Aurevia Solution</a> as a service to the Ummah. There is no premium tier and nothing locked behind a payment.</p>
+<p>Islamic World Pro is developed by <a href="/about">UsamaBuilds</a> as a service to the Ummah. There is no premium tier and nothing locked behind a payment.</p>
 ''',
 faq=[
 ('Is there an Islamic app without ads?', 'Yes. Islamic World Pro has no ads anywhere — no banners, interstitials or sponsored content — and no subscription or in-app purchases.'),
