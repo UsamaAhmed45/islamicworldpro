@@ -673,3 +673,6 @@
 .gx-cell.dark{background:linear-gradient(160deg,#0b3326,#04140e);}
 .gx-share-wa{background:#1f9d57;box-shadow:0 12px 26px -12px rgba(31,157,87,.6);}
 .gx-hadith-ar{color:var(--g-champ);}
+.gx-bento.gx-three{grid-template-columns:repeat(3,1fr);}
+@media (max-width:1020px){.gx-bento.gx-three{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:700px){.gx-bento.gx-three{grid-template-columns:1fr;}}

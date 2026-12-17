@@ -1,0 +1,83 @@
+[
+ {
+  "slug": "islamic-world-pro-promo",
+  "title": "Islamic World Pro Promo \u2014 Everything a Muslim Needs in One Free App",
+  "desc": "A 50-second tour of Islamic World Pro: the full Qur'an, Hifz Mode with recitation check, Adhan alarm, morning and evening azkar, duas, Hadith and more \u2014 free, with no ads.",
+  "file": "promo-reel.mp4",
+  "poster": "promo-reel-poster.webp",
+  "dur": 50,
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "app-walkthrough",
+  "title": "Islamic World Pro App Walkthrough (Full Tour)",
+  "desc": "A full walkthrough of Islamic World Pro: Qur'an with Tajweed and Hifz Mode, prayer times and Qibla, daily azkar, the Hadith library, Ask Imam and more.",
+  "file": "app-walkthrough-720.mp4",
+  "poster": "video-poster.webp",
+  "dur": 82,
+  "date": "2026-08-31"
+ },
+ {
+  "slug": "app-overview",
+  "title": "App overview \u2014 Islamic World Pro Feature Video",
+  "desc": "A quick tour of the Islamic World Pro home screen: everything you need in one app.",
+  "file": "feature-app-overview.mp4",
+  "poster": "videos/feature-app-overview.webp",
+  "dur": 5,
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "prayer-qibla",
+  "title": "Prayer times & Qibla \u2014 Islamic World Pro Feature Video",
+  "desc": "Next-prayer countdown, Adhan alerts and a live Qibla compass in Islamic World Pro.",
+  "file": "feature-prayer-qibla.mp4",
+  "poster": "videos/feature-prayer-qibla.webp",
+  "dur": 12,
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "hadith-azkar-duas",
+  "title": "Hadith, Azkar & Duas \u2014 Islamic World Pro Feature Video",
+  "desc": "Nine Hadith books plus morning and evening azkar and sourced duas in Islamic World Pro.",
+  "file": "feature-hadith-azkar-duas.mp4",
+  "poster": "videos/feature-hadith-azkar-duas.webp",
+  "dur": 14,
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "ask-imam-kids-corner",
+  "title": "Ask Imam & Kids Corner \u2014 Islamic World Pro Feature Video",
+  "desc": "Ask Islamic questions by voice or text, and a colourful learning area for children.",
+  "file": "feature-ask-imam-kids-corner.mp4",
+  "poster": "videos/feature-ask-imam-kids-corner.webp",
+  "dur": 9,
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "zakat-jummah-mode",
+  "title": "Zakat & Jummah Mode \u2014 Islamic World Pro Feature Video",
+  "desc": "A Zakat calculator with Nisab and a Friday Sunnah checklist in Islamic World Pro.",
+  "file": "feature-zakat-jummah-mode.mp4",
+  "poster": "videos/feature-zakat-jummah-mode.webp",
+  "dur": 4,
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "wallpapers-nearby-widgets",
+  "title": "Wallpapers, Nearby & Widgets \u2014 Islamic World Pro Feature Video",
+  "desc": "Islamic wallpapers, nearby mosques and halal food, and home-screen widgets.",
+  "file": "feature-wallpapers-nearby-widgets.mp4",
+  "poster": "videos/feature-wallpapers-nearby-widgets.webp",
+  "dur": 4,
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "calendar-backup-settings",
+  "title": "Calendar, Backup & Settings \u2014 Islamic World Pro Feature Video",
+  "desc": "Hijri calendar, backup and restore, themes and nine app languages.",
+  "file": "feature-calendar-backup-settings.mp4",
+  "poster": "videos/feature-calendar-backup-settings.webp",
+  "dur": 4,
+  "date": "2026-12-05"
+ }
+]

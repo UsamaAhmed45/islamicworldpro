@@ -15,11 +15,11 @@ Rules
 
 | Day | File | Slug | Target keyword |
 |----:|------|------|----------------|
-| 1 | 01-ayatul-kursi.json | ayatul-kursi | ayatul kursi (Arabic, meaning, benefits) |
-| 2 | 02-duas-before-sleeping.json | duas-before-sleeping | dua before sleeping |
+| 1 ✅ 5 Dec | 01-ayatul-kursi.json | ayatul-kursi | ayatul kursi (Arabic, meaning, benefits) |
+| 2 ✅ 16 Dec | 02-duas-before-sleeping.json | duas-before-sleeping | dua before sleeping |
 | 3 | 03-surah-yaseen.json | surah-yaseen | surah yaseen benefits / how to read |
 | 4 | 04-morning-evening-azkar.json | morning-evening-azkar | morning and evening azkar |
-| 5 | 05-how-to-wake-up-for-fajr.json | how-to-wake-up-for-fajr | how to wake up for fajr |
+| 5 ✅ 17 Dec | 05-how-to-wake-up-for-fajr.json | how-to-wake-up-for-fajr | how to wake up for fajr |
 | 6 | 06-surah-al-mulk.json | surah-al-mulk | surah mulk benefits |
 | 7 | 07-jummah-sunnahs.json | jummah-sunnahs | sunnahs of jummah / friday |
 | 8 | 08-how-to-make-up-missed-prayers.json | how-to-make-up-missed-prayers | qada namaz / missed prayers |
@@ -32,3 +32,5 @@ Rules
 | 15 | 15-laylatul-qadr.json | laylatul-qadr | laylatul qadr dua and signs |
 
 Publish: `python3 tools/daily/publish.py tools/daily/articles/NN-slug.json`, then commit and push.
+
+Note: never use the word "Lord" in translations or duas — use "Allah" (or "Rabb" where a noun is needed).

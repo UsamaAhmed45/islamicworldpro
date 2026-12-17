@@ -23,6 +23,9 @@ SECTIONS = [  # (sitemap file, predicate on relative path)
     ('sitemap-prayer-times.xml', lambda p: p.startswith('prayer-times/')),
     ('sitemap-azkar.xml', lambda p: p.startswith('azkar/')),
     ('sitemap-guides.xml', lambda p: p.startswith('blog/')),
+    ('sitemap-duas.xml', lambda p: p.startswith('duas/')),
+    ('sitemap-languages.xml', lambda p: p.split('/')[0] in ('ur','ar','hi','bn','id','ms','tr','fr')),
+    ('sitemap-watch.xml', lambda p: p.startswith('videos/')),
 ]
 
 
@@ -87,6 +90,22 @@ for fname, pred in SECTIONS:
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '</urlset>\n')
     written.append((fname, max(m for *_, m in rows), len(rows)))
+
+
+# Video sitemap: enrich sitemap-watch.xml with <video:video> entries (tools/videos.json)
+if os.path.exists('tools/videos.json') and os.path.exists('sitemap-watch.xml'):
+    import json as _j
+    vids = _j.load(open('tools/videos.json', encoding='utf-8'))
+    def _v(v):
+        return (f'  <url><loc>{BASE}/videos/{v["slug"]}</loc>'
+                f'<video:video><video:thumbnail_loc>{BASE}/assets/img/{escape(v["poster"])}</video:thumbnail_loc>'
+                f'<video:title>{escape(v["title"])}</video:title><video:description>{escape(v["desc"])}</video:description>'
+                f'<video:content_loc>{BASE}/assets/video/{escape(v["file"])}</video:content_loc>'
+                f'<video:duration>{int(v["dur"])}</video:duration><video:publication_date>{v["date"]}T00:00:00+03:00</video:publication_date>'
+                f'<video:family_friendly>yes</video:family_friendly></video:video></url>\n')
+    open('sitemap-watch.xml', 'w', encoding='utf-8').write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n' + ''.join(_v(v) for v in vids) + '</urlset>\n')
 
 idx = ''.join(f'  <sitemap><loc>{BASE}/{f}</loc><lastmod>{m}</lastmod></sitemap>\n' for f, m, _ in written)
 open('sitemap.xml', 'w', encoding='utf-8').write(

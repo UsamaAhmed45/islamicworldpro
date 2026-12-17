@@ -75,9 +75,9 @@ window.IWP_UR_MORE = {
   '"Verily, with hardship comes ease."': '"بے شک تنگی کے ساتھ آسانی ہے۔"',
   '"Indeed, Allah is with the patient."': '"بے شک اللہ صبر کرنے والوں کے ساتھ ہے۔"',
   '"Whoever believes in Allah and the Last Day should speak good or remain silent."': '"جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے وہ اچھی بات کہے یا خاموش رہے۔"',
-  '"Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."': '"اے ہمارے رب! ہمیں دنیا میں بھی بھلائی دے اور آخرت میں بھی بھلائی دے، اور ہمیں آگ کے عذاب سے بچا۔"',
+  '"O Allah, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."': '"اے اللہ! ہمیں دنیا میں بھی بھلائی دے اور آخرت میں بھی بھلائی دے، اور ہمیں آگ کے عذاب سے بچا۔"',
   '"The strong one is not the one who overcomes people through strength, but the one who controls himself while angry."': '"طاقتور وہ نہیں جو لوگوں کو پچھاڑ دے، بلکہ طاقتور وہ ہے جو غصے کے وقت خود پر قابو رکھے۔"',
-  '"My Lord, forgive me and accept my repentance; indeed, You are the Accepting of Repentance, the Merciful."': '"اے میرے رب! مجھے بخش دے اور میری توبہ قبول فرما، بے شک تو توبہ قبول کرنے والا، رحم کرنے والا ہے۔"',
+  '"O Allah, forgive me and accept my repentance; indeed, You are the Accepting of Repentance, the Merciful."': '"اے اللہ! مجھے بخش دے اور میری توبہ قبول فرما، بے شک تو توبہ قبول کرنے والا، رحم کرنے والا ہے۔"',
   '"The most complete believers in faith are those with the best character."': '"ایمان میں سب سے کامل مومن وہ ہیں جن کے اخلاق سب سے اچھے ہیں۔"',
 
   /* ---------------------------------------------------------------- Features */
