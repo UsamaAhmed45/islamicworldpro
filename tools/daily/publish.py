@@ -70,6 +70,7 @@ def main():
         open('llms.txt', 'w', encoding='utf-8').write(s)
 
     subprocess.run([sys.executable, 'tools/build_sitemap.py'], check=True)
+    subprocess.run([sys.executable, 'tools/build_feed.py'], check=True)
     print('published', a['slug'], date)
 
 
