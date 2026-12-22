@@ -98,3 +98,9 @@ Last updated: 2026-09-29
 - [Hajj & Umrah](https://islamicworldpro.com/hajj-umrah): step-by-step method with duas.
 - [Online Tasbih Counter](https://islamicworldpro.com/tasbih): free digital tasbih with Tasbih Fatimah mode.
 - [Site Map](https://islamicworldpro.com/site-map): every page on the site.
+
+## New daily-use pages (Dec 2026)
+- [Islamic Date Today](https://islamicworldpro.com/islamic-date-today): today's Hijri date (Umm al-Qura, adjustable ±1 day), Hijri–Gregorian converter, Islamic calendar 2027 with Ramadan and Eid dates.
+- [Dua e Qunoot](https://islamicworldpro.com/duas/dua-e-qunoot): both versions for Witr in Arabic, transliteration, English and Urdu, with references.
+- [Sehri and Iftar Dua](https://islamicworldpro.com/duas/sehri-iftar-dua): dua for breaking the fast (Abu Dawud 2357), Sehri intention and Sunnah of fasting.
+- Every prayer-times city page now includes the full 2027 timetable and Ramadan 2027 Sehri/Iftar times.

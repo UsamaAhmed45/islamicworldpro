@@ -617,6 +617,24 @@
   </div>
 </section>
 <!-- /iwp:home-today -->
+<!-- iwp:daily -->
+<style>.dd-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.dd-card{padding:26px 24px;border-radius:24px;background:rgba(255,255,255,.82);border:1px solid #e6efe9;box-shadow:0 20px 44px -30px rgba(11,61,42,.45);display:flex;flex-direction:column}.dd-card .k{color:#b08a3e;font-weight:800;letter-spacing:.12em;font-size:.76rem;text-transform:uppercase}.dd-card .ar{font-family:var(--font-arabic);font-size:1.6rem;line-height:2.1;color:#0b3d2a;margin:12px 0 6px;text-align:right}.dd-card .en{color:#3d4a43;line-height:1.75;margin:0 0 12px}.dd-card .rf{margin-top:auto;font-size:.88rem;color:#5b6a61}.dd-card .rf a{color:#0b3d2a;font-weight:700}.dd-date{text-align:center;margin:0 0 18px;color:#3d4a43}.dd-date a{color:#0b3d2a;font-weight:800}@media(max-width:800px){.dd-grid{grid-template-columns:1fr}}</style>
+<section class="section-light" id="daily" style="padding-bottom:10px"><div class="container">
+<div class="gx-head reveal" style="margin-bottom:14px"><span class="eyebrow" style="justify-content:center;">Every day</span><h2>Ayah &amp; Hadith of the Day</h2></div>
+<p class="dd-date">Today is <a href="/islamic-date-today" id="ddHijri">the Islamic date</a> · new verse and hadith every day</p>
+<div class="dd-grid">
+<article class="dd-card"><span class="k">Ayah of the day</span><p class="ar" lang="ar" dir="rtl" id="ddAAr">كُنتُمۡ خَيۡرَ أُمَّةٍ أُخۡرِجَتۡ لِلنَّاسِ تَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَتَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِ وَتُؤۡمِنُونَ بِٱللَّهِۗ وَلَوۡ ءَامَنَ أَهۡلُ ٱلۡكِتَٰبِ لَكَانَ خَيۡرً ا لَّهُمۚ مِّنۡهُمُ ٱلۡمُؤۡمِنُونَ وَأَكۡثَرُهُمُ ٱلۡفَٰسِقُونَ</p><p class="en" id="ddAEn">“Ye are the best community that hath been raised up for mankind. Ye enjoin right conduct and forbid indecency; and ye believe in Allah. And if the People of the Scripture had believed it had been better for them. Some of them are believers; but most of them are evil-livers”</p><p class="rf"><a id="ddARef" href="/quran/ali-imran">Surah Ali &#x27;Imran 3:110</a> · Pickthall translation</p></article>
+<article class="dd-card"><span class="k">Hadith of the day</span><p class="en" id="ddHEn"><em>Al-Bara&#x27; bin &#x27;Azib (May Allah be pleased with them) reported:</em> I heard the Prophet (ﷺ) reciting Surat Wat-Teen Waz-Zaitun (Chapter 95) during the &#x27;Isha&#x27; prayer. I have never heard anyone reciting it in a more beautiful voice than his.</p><p class="rf" id="ddHRef">Riyad as-Salihin 327</p></article>
+</div>
+<p style="text-align:center;margin:16px 0 0"><a class="btn btn-line-dark btn-sm" href="/islamic-date-today">Islamic calendar</a> <a class="btn btn-line-dark btn-sm" href="/azkar/morning-azkar">Morning azkar</a> <a class="btn btn-line-dark btn-sm" href="/tasbih">Online tasbih</a></p>
+</div></section>
+<script>(function(){function go(){var n=new Date(),s=new Date(n.getFullYear(),0,0),doy=Math.floor((n-s)/864e5);
+try{var p={};new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).formatToParts(n).forEach(function(x){p[x.type]=x.value});document.getElementById("ddHijri").textContent=p.day+" "+p.month+" "+parseInt(p.year)+" AH"}catch(e){}
+fetch("/assets/data/daily-365.json").then(function(r){return r.json()}).then(function(d){var a=d.ayahs[doy%d.ayahs.length],h=d.hadiths[doy%d.hadiths.length];
+document.getElementById("ddAAr").textContent=a.ar;document.getElementById("ddAEn").textContent="“"+a.en+"”";var r=document.getElementById("ddARef");r.textContent=a.ref;r.href=a.url;
+var e=document.getElementById("ddHEn");e.innerHTML="";var i=document.createElement("em");i.textContent=h.n+" ";e.appendChild(i);e.appendChild(document.createTextNode(h.en));document.getElementById("ddHRef").textContent=h.ref}).catch(function(){})}
+if("IntersectionObserver"in window){var o=new IntersectionObserver(function(x){if(x[0].isIntersecting){o.disconnect();go()}},{rootMargin:"300px"});o.observe(document.getElementById("daily"))}else go()})();</script>
+<!-- /iwp:daily -->
 
 <!-- iwp:new137 -->
 <section class="section-light" id="whats-new" style="padding-bottom:0;"><div class="container"><div class="gx-head reveal" style="margin-bottom:26px;"><span class="eyebrow" style="justify-content:center;">New in version 1.3.7</span><h2>Fresh in the latest update</h2></div>
