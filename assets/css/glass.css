@@ -676,3 +676,7 @@
 .gx-bento.gx-three{grid-template-columns:repeat(3,1fr);}
 @media (max-width:1020px){.gx-bento.gx-three{grid-template-columns:repeat(2,1fr);}}
 @media (max-width:700px){.gx-bento.gx-three{grid-template-columns:1fr;}}
+
+/* fix: readable cards in dark sections (Dec 22) */
+:root:not([data-theme]) .section-dark .feature-card h3,:root:not([data-theme]) .feature-card.on-dark h3{color:#f6f3ec;}
+:root:not([data-theme]) .section-dark .feature-card p,:root:not([data-theme]) .feature-card.on-dark p{color:rgba(246,243,236,.8);opacity:1;}

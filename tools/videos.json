@@ -1,8 +1,8 @@
 [
  {
   "slug": "islamic-world-pro-promo",
-  "title": "Islamic World Pro Promo \u2014 Everything a Muslim Needs in One Free App",
-  "desc": "A 50-second tour of Islamic World Pro: the full Qur'an, Hifz Mode with recitation check, Adhan alarm, morning and evening azkar, duas, Hadith and more \u2014 free, with no ads.",
+  "title": "Islamic World Pro Promo — Everything a Muslim Needs in One Free App",
+  "desc": "A 50-second tour of Islamic World Pro: the full Qur'an, Hifz Mode with recitation check, Adhan alarm, morning and evening azkar, duas, Hadith and more — free, with no ads.",
   "file": "promo-reel.mp4",
   "poster": "promo-reel-poster.webp",
   "dur": 50,
@@ -19,7 +19,7 @@
  },
  {
   "slug": "app-overview",
-  "title": "App overview \u2014 Islamic World Pro Feature Video",
+  "title": "App overview — Islamic World Pro Feature Video",
   "desc": "A quick tour of the Islamic World Pro home screen: everything you need in one app.",
   "file": "feature-app-overview.mp4",
   "poster": "videos/feature-app-overview.webp",
@@ -28,7 +28,7 @@
  },
  {
   "slug": "prayer-qibla",
-  "title": "Prayer times & Qibla \u2014 Islamic World Pro Feature Video",
+  "title": "Prayer times & Qibla — Islamic World Pro Feature Video",
   "desc": "Next-prayer countdown, Adhan alerts and a live Qibla compass in Islamic World Pro.",
   "file": "feature-prayer-qibla.mp4",
   "poster": "videos/feature-prayer-qibla.webp",
@@ -37,7 +37,7 @@
  },
  {
   "slug": "hadith-azkar-duas",
-  "title": "Hadith, Azkar & Duas \u2014 Islamic World Pro Feature Video",
+  "title": "Hadith, Azkar & Duas — Islamic World Pro Feature Video",
   "desc": "Nine Hadith books plus morning and evening azkar and sourced duas in Islamic World Pro.",
   "file": "feature-hadith-azkar-duas.mp4",
   "poster": "videos/feature-hadith-azkar-duas.webp",
@@ -46,7 +46,7 @@
  },
  {
   "slug": "ask-imam-kids-corner",
-  "title": "Ask Imam & Kids Corner \u2014 Islamic World Pro Feature Video",
+  "title": "Ask Imam & Kids Corner — Islamic World Pro Feature Video",
   "desc": "Ask Islamic questions by voice or text, and a colourful learning area for children.",
   "file": "feature-ask-imam-kids-corner.mp4",
   "poster": "videos/feature-ask-imam-kids-corner.webp",
@@ -55,7 +55,7 @@
  },
  {
   "slug": "zakat-jummah-mode",
-  "title": "Zakat & Jummah Mode \u2014 Islamic World Pro Feature Video",
+  "title": "Zakat & Jummah Mode — Islamic World Pro Feature Video",
   "desc": "A Zakat calculator with Nisab and a Friday Sunnah checklist in Islamic World Pro.",
   "file": "feature-zakat-jummah-mode.mp4",
   "poster": "videos/feature-zakat-jummah-mode.webp",
@@ -64,7 +64,7 @@
  },
  {
   "slug": "wallpapers-nearby-widgets",
-  "title": "Wallpapers, Nearby & Widgets \u2014 Islamic World Pro Feature Video",
+  "title": "Wallpapers, Nearby & Widgets — Islamic World Pro Feature Video",
   "desc": "Islamic wallpapers, nearby mosques and halal food, and home-screen widgets.",
   "file": "feature-wallpapers-nearby-widgets.mp4",
   "poster": "videos/feature-wallpapers-nearby-widgets.webp",
@@ -73,11 +73,38 @@
  },
  {
   "slug": "calendar-backup-settings",
-  "title": "Calendar, Backup & Settings \u2014 Islamic World Pro Feature Video",
+  "title": "Calendar, Backup & Settings — Islamic World Pro Feature Video",
   "desc": "Hijri calendar, backup and restore, themes and nine app languages.",
   "file": "feature-calendar-backup-settings.mp4",
   "poster": "videos/feature-calendar-backup-settings.webp",
   "dur": 4,
   "date": "2026-12-05"
+ },
+ {
+  "slug": "islamic-world-pro-app-tour",
+  "title": "Islamic World Pro in 32 Seconds — Qur'an, Prayer Times, Duas & 9 Languages",
+  "desc": "A 32-second look at Islamic World Pro: the Qur'an in Mushaf, Tajweed and translation, prayer times with Adhan and a live Qibla compass, duas, azkar and Hadith, 9 languages and 5 themes.",
+  "file": "app-tour-32s.mp4",
+  "poster": "videos/islamic-world-pro-app-tour.webp",
+  "dur": 32,
+  "date": "2026-12-22"
+ },
+ {
+  "slug": "islamic-world-pro-full-app-ad-2026",
+  "title": "Islamic World Pro 2026 — 12 Features in 54 Seconds (Prayer, Hadith, Duas, Qibla)",
+  "desc": "Watch Islamic World Pro in 54 seconds: prayer times with Adhan, authentic hadith books, 240+ duas with references, a live Qibla compass, the Seerah, daily hadith on your lock screen and the 99 Names of Allah.",
+  "file": "full-app-ad-2026.mp4",
+  "poster": "videos/islamic-world-pro-full-app-ad-2026.webp",
+  "dur": 54,
+  "date": "2026-12-22"
+ },
+ {
+  "slug": "seerah-life-of-the-prophet",
+  "title": "The Seerah in Islamic World Pro — The Life of Our Beloved Prophet ﷺ, Step by Step",
+  "desc": "The new Seerah section in Islamic World Pro: 40 events in 6 periods from Makkah to Madinah, each with the year and place, an ayah or Sahih hadith, and a lesson for daily life, in 9 languages.",
+  "file": "seerah-reel-midnight.mp4",
+  "poster": "videos/seerah-life-of-the-prophet.webp",
+  "dur": 18,
+  "date": "2026-12-22"
  }
 ]
