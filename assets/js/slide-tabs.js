@@ -45,6 +45,18 @@
     // Position instantly (no slide-in animation) on first paint.
     moveHighlightTo(activeTab, false);
 
+    // Fonts load after DOMContentLoaded and change the tab widths: re-measure once they are ready.
+    function settle() {
+      const hovered = tabs.find((t) => t.matches(":hover"));
+      moveHighlightTo(hovered || activeTab, false);
+    }
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(settle);
+    window.addEventListener("load", settle);
+    if ("ResizeObserver" in window) {
+      let raf = 0;
+      new ResizeObserver(() => { cancelAnimationFrame(raf); raf = requestAnimationFrame(settle); }).observe(wrap);
+    }
+
     let resizeTimer = null;
     window.addEventListener(
       "resize",
