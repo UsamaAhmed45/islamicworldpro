@@ -83,3 +83,21 @@ When every R-row is done, add new Ramadan topics with high search interest (for 
 city timetables: Riyadh, Abu Dhabi, Kuwait, Muscat, Lahore, Dhaka, Jakarta, Kuala Lumpur, Istanbul,
 London) and keep going until Ramadan ends; after Eid switch the extra article to Shawwal and
 general topics.
+
+## New Year series — published as the general article until 1 January 2027
+
+Until 1 January 2027 (Asia/Qatar), the daily GENERAL article comes from this list first
+(first row without ✅). From 2 January, go back to the main table. Write these with care:
+on whether celebrating 1 January is allowed, scholars differ — present the main views fairly,
+without a fatwa, and suggest asking a local scholar. There is no special Sunnah dua or prayer
+for 1 January or for the Hijri new year; say so plainly, and share general authentic duas
+(and the dua on seeing the new moon, Jami` at-Tirmidhi 3451, graded hasan) instead.
+Dates below come from the Umm al-Qura calendar and may differ by a day with moon sighting.
+
+| # | File | Slug | Target keywords |
+|--:|------|------|-----------------|
+| N1 | n01-new-year-in-islam.json | new-year-in-islam | new year in Islam, is celebrating new year haram, Islamic view of 1 January |
+| N2 | n02-new-year-dua.json | new-year-dua | new year dua, dua for the new year 2027, prayer for a blessed year |
+| N3 | n03-new-year-goals-for-muslims-2027.json | new-year-goals-for-muslims-2027 | new year resolutions for Muslims 2027, Islamic goals for the year |
+| N4 | n04-islamic-calendar-2027.json | islamic-calendar-2027 | Islamic calendar 2027, Hijri dates 2027: Rajab, Shaban, Ramadan (from ~8 Feb), Eid al-Fitr (~9–10 Mar), Arafah and Eid al-Adha (~16–17 May), Islamic new year 1449 (~6 Jun), Ashura (~15 Jun) |
+| N5 | n05-islamic-new-year-1449.json | islamic-new-year-1449 | Islamic new year 2027, 1 Muharram 1449 date, Hijri new year, Ashura fasting (publish in this slot only if N1–N4 are done; otherwise keep it for late May 2027) |
