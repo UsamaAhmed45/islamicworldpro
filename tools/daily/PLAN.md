@@ -18,7 +18,7 @@ Rules
 | 1 ✅ 5 Dec | 01-ayatul-kursi.json | ayatul-kursi | ayatul kursi (Arabic, meaning, benefits) |
 | 2 ✅ 16 Dec | 02-duas-before-sleeping.json | duas-before-sleeping | dua before sleeping |
 | 3 | 03-surah-yaseen.json | surah-yaseen | surah yaseen benefits / how to read |
-| 4 | 04-ramadan-fasting-rules.json | ramadan-fasting-rules | what breaks the fast / roza rules (Ramadan 2027) |
+| 4 ✅ 23 Dec | 04-ramadan-fasting-rules.json | ramadan-fasting-rules | what breaks the fast / roza rules (Ramadan 2027) |
 | 5 ✅ 17 Dec | 05-how-to-wake-up-for-fajr.json | how-to-wake-up-for-fajr | how to wake up for fajr |
 | 6 | 06-surah-al-mulk.json | surah-al-mulk | surah mulk benefits |
 | 7 | 07-jummah-sunnahs.json | jummah-sunnahs | sunnahs of jummah / friday |
