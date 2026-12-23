@@ -20,9 +20,13 @@
         const y = -(i * Y_STEP);
         const scale = 1 - i * 0.025;
         card.style.zIndex = String(total - i);
+        // Only the top few cards are ever visible: hide the rest so the browser paints 4 cards, not 23.
+        const shown = i < 4;
+        card.style.visibility = shown ? "visible" : "hidden";
+        card.classList.toggle("is-top", i === 0);
         if (instant) card.style.transition = "none";
         card.style.transform = `translate(${x}px, ${y}px) rotate(${rotate}deg) scale(${scale})`;
-        card.style.opacity = "1";
+        card.style.opacity = shown ? "1" : "0";
         if (instant) {
           void card.offsetWidth; // force reflow
           card.style.transition = "";
@@ -32,6 +36,7 @@
 
     layout(true);
 
+    let raf = 0;
     let dragging = false, startX = 0, startY = 0, curX = 0, curY = 0, activePointerId = null;
 
     function onPointerDown(e) {
@@ -53,8 +58,11 @@
       const top = order[0];
       curX = e.clientX - startX;
       curY = e.clientY - startY;
-      const rotate = curX * 0.05;
-      top.style.transform = `translate(${curX}px, ${curY}px) rotate(${rotate}deg)`;
+      if (raf) return; // one paint per frame, however fast the pointer moves
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        top.style.transform = `translate(${curX}px, ${curY}px) rotate(${curX * 0.05}deg)`;
+      });
     }
 
     function onPointerUp(e) {
@@ -88,7 +96,12 @@
       card.addEventListener("pointerdown", onPointerDown);
     });
 
-    window.addEventListener("resize", () => layout(true));
+    let lastW = window.innerWidth, rt = 0;
+    window.addEventListener("resize", () => {
+      if (window.innerWidth === lastW) return; // phone address bar showing/hiding: nothing to redo
+      lastW = window.innerWidth;
+      clearTimeout(rt); rt = setTimeout(() => layout(true), 120);
+    }, { passive: true });
   }
 
   function boot() {

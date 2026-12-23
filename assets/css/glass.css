@@ -680,3 +680,16 @@
 /* fix: readable cards in dark sections (Dec 22) */
 :root:not([data-theme]) .section-dark .feature-card h3,:root:not([data-theme]) .feature-card.on-dark h3{color:#f6f3ec;}
 :root:not([data-theme]) .section-dark .feature-card p,:root:not([data-theme]) .feature-card.on-dark p{color:rgba(246,243,236,.8);opacity:1;}
+
+/* ---------- Speed (Dec 23): no live blur behind cards on light sections; 23-card stack paints only 4 ---------- */
+:root:not([data-theme]) :is(.feature-card,.blog-card,.accordion-item,.qa-tile,.nm-card,.hcard,.dua-card,.dhikr,.sc,.step-item,.swipe-card,.deck-card,.info-card,.pt-card,.az-card){
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+  background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(255,255,255,.74));
+}
+.swipe-card{will-change:auto;}
+.swipe-card.is-top,.swipe-card.dragging{will-change:transform;}
+:root:not([data-theme]) .swipe-card{
+  background:linear-gradient(168deg,#fffdf8 0%,#f7f1e3 100%);
+  box-shadow:0 22px 44px -26px rgba(11,61,42,.38),inset 0 1px 0 #fff;
+}
+.swipe-card-icon.icon-plain img{filter:none;}
