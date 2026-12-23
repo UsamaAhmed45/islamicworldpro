@@ -693,3 +693,47 @@
   box-shadow:0 22px 44px -26px rgba(11,61,42,.38),inset 0 1px 0 #fff;
 }
 .swipe-card-icon.icon-plain img{filter:none;}
+
+/* ===== Card polish v7 (Dec 23): realistic glass without live blur — light catches the top-left edge,
+   a faint gold warmth in the far corner, a hairline gold rim and two-layer depth. Smooth lift on hover. ===== */
+:root:not([data-theme]) :is(.feature-card,.blog-card,.accordion-item,.qa-tile,.nm-card,.hcard,.dua-card,.dhikr,.sc,.step-item,.deck-card,.info-card,.pt-card,.az-card){
+  background:
+    radial-gradient(130% 90% at 0% 0%,rgba(255,255,255,.98) 0%,rgba(255,255,255,0) 52%),
+    radial-gradient(90% 70% at 100% 100%,rgba(216,184,115,.12) 0%,rgba(216,184,115,0) 62%),
+    linear-gradient(160deg,rgba(255,255,255,.9) 0%,rgba(249,244,233,.8) 100%);
+  border:1px solid rgba(255,255,255,.95);
+  box-shadow:
+    0 0 0 1px rgba(201,150,46,.13),
+    inset 0 1px 0 rgba(255,255,255,1),
+    inset 0 -1px 0 rgba(11,61,42,.05),
+    0 2px 6px -2px rgba(11,61,42,.08),
+    0 22px 44px -28px rgba(11,61,42,.34);
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s cubic-bezier(.2,.8,.2,1),border-color .3s;
+}
+:root:not([data-theme]) :is(.feature-card,.blog-card,.qa-tile,.nm-card,.hcard,.dua-card,.deck-card,.info-card,.pt-card,.az-card):hover{
+  transform:translateY(-5px);
+  border-color:#fff;
+  box-shadow:
+    0 0 0 1px rgba(201,150,46,.38),
+    0 0 0 5px rgba(231,196,106,.12),
+    inset 0 1px 0 #fff,
+    0 4px 10px -4px rgba(11,61,42,.12),
+    0 34px 60px -30px rgba(11,61,42,.45);
+}
+/* Dark sections: smoked glass with a gold rim */
+:root:not([data-theme]) .section-dark :is(.feature-card,.blog-card,.info-card){
+  background:
+    radial-gradient(120% 80% at 0% 0%,rgba(255,255,255,.10) 0%,rgba(255,255,255,0) 55%),
+    linear-gradient(160deg,rgba(28,92,66,.55) 0%,rgba(6,38,26,.6) 100%);
+  border:1px solid rgba(231,196,106,.20);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 24px 50px -30px rgba(0,0,0,.7);
+}
+:root:not([data-theme]) .section-dark :is(.feature-card,.blog-card,.info-card):hover{
+  border-color:rgba(231,196,106,.48);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 4px rgba(231,196,106,.08),0 34px 60px -30px rgba(0,0,0,.8);
+}
+/* Azkar/Duas category tiles: room for two-line Arabic titles, smooth lift */
+.cat{min-height:196px;padding-top:88px;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;}
+.cat:hover{transform:translateY(-5px);box-shadow:0 30px 50px -28px rgba(0,0,0,.55),0 0 0 1px rgba(231,196,106,.35);}
+@media (max-width:640px){.cat{min-height:172px;padding-top:76px;}}
+@media (prefers-reduced-motion:reduce){:root:not([data-theme]) :is(.feature-card,.blog-card,.qa-tile,.nm-card,.hcard,.dua-card,.cat):hover{transform:none;}}

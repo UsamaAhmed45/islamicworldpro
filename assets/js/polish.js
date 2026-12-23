@@ -210,7 +210,7 @@
     }
 
     /* Count-up numbers (e.g. homepage stats); final value is already in the HTML */
-    var nums = d.querySelectorAll('[data-count]');
+    var nums = Array.prototype.filter.call(d.querySelectorAll('[data-count]'), function (n) { return !n.children.length && /^[\d,.\s+%kKmM]*$/.test(n.textContent.trim()); }); // stat numbers only, never dua/dhikr cards that carry a repeat count
     if (nums.length && !reduce && 'IntersectionObserver' in w) {
       var fmt = function (v) { return Math.round(v).toLocaleString('en-US'); };
       var cio = new IntersectionObserver(function (es) {
