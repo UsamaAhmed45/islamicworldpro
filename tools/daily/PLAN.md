@@ -41,3 +41,45 @@ Order: publish the Ramadan topics (4, 9, 15, 16, 17, 18) before 1 February 2027,
 Publish: `python3 tools/daily/publish.py tools/daily/articles/NN-slug.json`, then commit and push.
 
 Note: never use the word "Lord" in translations or duas — use "Allah" (or "Rabb" where a noun is needed).
+
+## Ramadan series — one extra article every day until Ramadan
+
+Every daily run also publishes ONE article from this list (first row without ✅), on top of
+the normal article from the table above. Each one should target the keywords shown, mention the
+free Islamic World Pro app naturally as a Ramadan app (Sehri & Iftar times, reminders, Ramadan
+widget, Ramadan timetable, the Qur'an in Ramadan reading plan) with a link to /#download, and link
+to /ramadan, /ramadan-duas, /sehri-iftar-dua, /laylatul-qadr and /prayer-times where they fit.
+Ramadan 1448 is expected to begin 8 February 2027 (Umm al-Qura), subject to moon sighting.
+
+| # | File | Slug | Target keywords |
+|--:|------|------|-----------------|
+| R1 | r01-best-ramadan-app.json | best-ramadan-app | best app for Ramadan 2027, Ramadan app, Ramadan times app |
+| R2 | r02-sehri-iftar-times-app.json | sehri-iftar-times-app | Sehri and Iftar times app, Sehri Iftar timings, suhoor and iftar time today |
+| R3 | r03-ramadan-2027-start-date.json | ramadan-2027-start-date | when does Ramadan 2027 start, Ramadan 2027 date, first roza 2027 |
+| R4 | r04-ramadan-calendar-2027.json | ramadan-calendar-2027 | Ramadan calendar 2027, Ramadan timetable 2027, Sehri Iftar calendar |
+| R5 | r05-ramadan-timings-doha-2027.json | ramadan-timings-doha-2027 | Ramadan timings 2027 Doha Qatar, Sehri Iftar time Doha |
+| R6 | r06-ramadan-timings-dubai-2027.json | ramadan-timings-dubai-2027 | Ramadan timings 2027 Dubai UAE, Iftar time Dubai |
+| R7 | r07-ramadan-timings-pakistan-2027.json | ramadan-timings-pakistan-2027 | Ramzan timing 2027 Karachi Lahore Islamabad, Sehri o Iftar timing Pakistan |
+| R8 | r08-ramadan-timings-saudi-2027.json | ramadan-timings-saudi-2027 | Ramadan timings 2027 Riyadh Jeddah Makkah, Imsakiyah 2027 |
+| R9 | r09-ramadan-timings-uk-2027.json | ramadan-timings-uk-2027 | Ramadan timetable 2027 London Birmingham, UK Sehri Iftar times |
+| R10 | r10-ramadan-preparation-checklist.json | ramadan-preparation-checklist | how to prepare for Ramadan, Ramadan checklist 2027 |
+| R11 | r11-intention-for-fasting.json | intention-for-fasting | niyyah for fasting, roza ki niyat, intention for Ramadan fast |
+| R12 | r12-what-to-eat-at-sehri.json | what-to-eat-at-sehri | best Sehri foods, healthy suhoor, what to eat at Sehri |
+| R13 | r13-sunnah-of-iftar.json | sunnah-of-iftar | Sunnah of breaking the fast, dates at Iftar, Iftar etiquette |
+| R14 | r14-who-is-excused-from-fasting.json | who-is-excused-from-fasting | who is exempt from fasting, sick, pregnant, travel, elderly |
+| R15 | r15-fidya-and-kaffarah-2027.json | fidya-and-kaffarah-2027 | fidya 2027 amount, kaffarah for missed fasts |
+| R16 | r16-fasting-while-travelling.json | fasting-while-travelling | fasting while travelling, musafir roza rules |
+| R17 | r17-quran-in-ramadan-reading-plan.json | quran-in-ramadan-reading-plan | Quran reading plan for Ramadan, how much Quran per day in Ramadan (Sunnah-based; no "khatam" customs, gatherings or special meals) |
+| R18 | r18-ramadan-for-kids.json | ramadan-for-kids | Ramadan for kids, teaching children to fast |
+| R19 | r19-ramadan-for-new-muslims.json | ramadan-for-new-muslims | first Ramadan as a new Muslim, Ramadan guide for reverts |
+| R20 | r20-fasting-at-work-and-exams.json | fasting-at-work-and-exams | fasting at work, studying while fasting, exams in Ramadan |
+| R21 | r21-sadaqah-in-ramadan.json | sadaqah-in-ramadan | charity in Ramadan, sadaqah rewards, feeding a fasting person |
+| R22 | r22-ramadan-mubarak-wishes.json | ramadan-mubarak-wishes | Ramadan Mubarak wishes 2027, Ramadan Kareem meaning, greetings |
+| R23 | r23-ramadan-health-tips.json | ramadan-health-tips | staying healthy in Ramadan, avoiding thirst and headaches while fasting |
+| R24 | r24-duas-for-ramadan-ashras.json | duas-for-ramadan-ashras | three ashras of Ramadan duas (state clearly that the narration dividing Ramadan into three parts is weak) |
+| R25 | r25-ramadan-goals.json | ramadan-goals | Ramadan goals, daily Ramadan routine, Ramadan planner |
+
+When every R-row is done, add new Ramadan topics with high search interest (for example more
+city timetables: Riyadh, Abu Dhabi, Kuwait, Muscat, Lahore, Dhaka, Jakarta, Kuala Lumpur, Istanbul,
+London) and keep going until Ramadan ends; after Eid switch the extra article to Shawwal and
+general topics.
