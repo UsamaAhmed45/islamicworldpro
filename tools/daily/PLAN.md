@@ -12,6 +12,11 @@ Rules
   where possible. Cite standard numbering (e.g. Sahih al-Bukhari 5010, Sahih Muslim 810).
 - No fatwa-style rulings on disputed matters; mention differences of opinion and advise a local scholar.
 - Do not copy text from other websites. Write originally.
+- Every article, the general one and the New Year ones too, must mention Ramadan until Eid al-Fitr
+  (about 9 March 2027): one line in the intro, one short h2/h3 section that ties the topic to Ramadan
+  (for example "Surah Al-Mulk in Ramadan nights"), one FAQ about Ramadan, and links to /ramadan and one
+  Ramadan article in /blog/. Keep it natural and true: never invent a special Ramadan virtue for a
+  surah, dua or act, and keep the article's own target keyword as the main topic.
 
 | Day | File | Slug | Target keyword |
 |----:|------|------|----------------|
