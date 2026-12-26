@@ -60,7 +60,7 @@ Ramadan 1448 is expected to begin 8 February 2027 (Umm al-Qura), subject to moon
 |--:|------|------|-----------------|
 | R1 ✅ 24 Dec | r01-best-ramadan-app.json | best-ramadan-app | best app for Ramadan 2027, Ramadan app, Ramadan times app |
 | R2 ✅ 25 Dec | r02-sehri-iftar-times-app.json | sehri-iftar-times-app | Sehri and Iftar times app, Sehri Iftar timings, suhoor and iftar time today |
-| R3 | r03-ramadan-2027-start-date.json | ramadan-2027-start-date | when does Ramadan 2027 start, Ramadan 2027 date, first roza 2027 |
+| R3 ✅ 26 Dec | r03-ramadan-2027-start-date.json | ramadan-2027-start-date | when does Ramadan 2027 start, Ramadan 2027 date, first roza 2027 |
 | R4 | r04-ramadan-calendar-2027.json | ramadan-calendar-2027 | Ramadan calendar 2027, Ramadan timetable 2027, Sehri Iftar calendar |
 | R5 | r05-ramadan-timings-doha-2027.json | ramadan-timings-doha-2027 | Ramadan timings 2027 Doha Qatar, Sehri Iftar time Doha |
 | R6 | r06-ramadan-timings-dubai-2027.json | ramadan-timings-dubai-2027 | Ramadan timings 2027 Dubai UAE, Iftar time Dubai |
@@ -103,6 +103,6 @@ Dates below come from the Umm al-Qura calendar and may differ by a day with moon
 |--:|------|------|-----------------|
 | N1 ✅ 24 Dec | n01-new-year-in-islam.json | new-year-in-islam | new year in Islam, is celebrating new year haram, Islamic view of 1 January |
 | N2 ✅ 25 Dec | n02-new-year-dua.json | new-year-dua | new year dua, dua for the new year 2027, prayer for a blessed year |
-| N3 | n03-new-year-goals-for-muslims-2027.json | new-year-goals-for-muslims-2027 | new year resolutions for Muslims 2027, Islamic goals for the year |
+| N3 ✅ 26 Dec | n03-new-year-goals-for-muslims-2027.json | new-year-goals-for-muslims-2027 | new year resolutions for Muslims 2027, Islamic goals for the year |
 | N4 | n04-islamic-calendar-2027.json | islamic-calendar-2027 | Islamic calendar 2027, Hijri dates 2027: Rajab, Shaban, Ramadan (from ~8 Feb), Eid al-Fitr (~9–10 Mar), Arafah and Eid al-Adha (~16–17 May), Islamic new year 1449 (~6 Jun), Ashura (~15 Jun) |
 | N5 | n05-islamic-new-year-1449.json | islamic-new-year-1449 | Islamic new year 2027, 1 Muharram 1449 date, Hijri new year, Ashura fasting (publish in this slot only if N1–N4 are done; otherwise keep it for late May 2027) |
