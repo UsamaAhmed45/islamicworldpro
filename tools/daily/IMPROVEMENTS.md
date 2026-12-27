@@ -48,6 +48,11 @@ Rules for every run
 - [ ] Eid al-Fitr 2027 page (expected ~9 March): Eid prayer method, takbirat, Sunnahs,
       Eid greetings — check PLAN.md row 18 first; if reserved, only add tools/links
 
+- [ ] Hadith pages ("Crawled - currently not indexed": ~1,135 in Search Console, mostly
+      Sahih al-Bukhari pages with the same English text as other sites): keep adding unique
+      value in batches — chapter (bab) title, links to related hadith in the same chapter,
+      and re-run python3 tools/hadith_related.py whenever a new page cites a Bukhari hadith
+
 ## Done log
 - 2026-12-26: 41 dua/azkar titles and descriptions rewritten; cut-off descriptions fixed.
 - 2026-12-27: Roman Urdu/Hindi meanings, word-by-word tables and Urdu FAQs on 15 dua
@@ -63,3 +68,5 @@ Rules for every run
   Ramadan Sehri/Iftar + Jumu'ah FAQs (visible + schema) on 109 city pages; image
   width/height on /videos; privacy breadcrumb. (Hijri converter already existed; azkar
   sub-pages already have their own tools via azkar.js.)
+- 2026-12-27 (evening): "This hadith is explained in" (114 cited hadith) and "Related on
+  Islamic World Pro" topic links added to 3,667 Sahih al-Bukhari pages via tools/hadith_related.py.
