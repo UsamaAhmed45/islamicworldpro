@@ -32,6 +32,8 @@ Usama has both Google Search Console and Bing Webmaster Tools set up for the sit
    Urdu) on purpose.
 3. After deploying, send the new and changed pages through IndexNow (Bing, Yandex). Stop
    at the first rate limit and say how many were accepted.
+   Then use what is left of the limit on the "IndexNow queue" below, from the top, and
+   delete each path from the queue once it returns 200 or 202.
 4. In the report, have separate short "Google" and "Bing" parts.
 
 Priorities from the Search Console export of 27 Dec 2026 (page: impressions in 24 h, position):
@@ -40,6 +42,92 @@ blog/new-year-dua 169, 6.9 · rabbana-atina 165, 8.0 · azan-alarm 131, 7.0 ·
 blog/best-islamic-app 98, 13.5 · sehri-iftar-dua 73, 11.0 · rabbana-zalamna-anfusana 70, 7.7 ·
 blog/ramadan-2027-start-date 69, 7.9 · rabbi-zidni-ilma 69, 9.6 · dua-for-rizq 52, 12.8 ·
 azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
+
+## IndexNow queue (paths not yet accepted; 10-20 a day)
+- /duas/dua-after-adhan
+- /duas/dua-after-wudu
+- /duas/dua-before-eating
+- /duas/dua-e-qunoot
+- /duas/dua-for-anger
+- /duas/dua-for-anxiety
+- /duas/dua-for-children
+- /duas/dua-for-debt
+- /duas/dua-for-entering-masjid
+- /duas/dua-for-entering-toilet
+- /duas/dua-for-forgiveness
+- /duas/dua-for-guidance
+- /duas/dua-for-hardship
+- /duas/dua-for-healing
+- /duas/dua-for-knowledge
+- /duas/dua-for-leaving-home
+- /duas/dua-for-marriage
+- /duas/dua-for-new-clothes
+- /duas/dua-for-parents
+- /duas/dua-for-patience
+- /duas/dua-for-protection
+- /duas/dua-for-rain
+- /duas/dua-for-rizq
+- /duas/dua-for-sneezing
+- /duas/dua-for-the-deceased
+- /duas/dua-for-travelling
+- /duas/dua-of-yunus
+- /duas/dua-when-waking-up
+- /duas/durood-ibrahimi
+- /duas/rabbana-afrigh-alayna-sabran
+- /duas/rabbana-hablana
+- /duas/rabbana-la-tuakhidhna
+- /duas/rabbana-la-tuzigh-qulubana
+- /duas/rabbana-taqabbal-minna
+- /duas/rabbana-zalamna-anfusana
+- /duas/rabbi-ighfir-li-wa-liwalidayya
+- /duas/rabbi-inni-lima-anzalta
+- /duas/rabbi-irhamhuma
+- /duas/rabbi-ishrah-li-sadri
+- /duas/rabbi-zidni-ilma
+- /ramadan
+- /ramadan-duas
+- /99-names-of-allah
+- /azan-alarm
+- /azkar
+- /azkar/after-salah
+- /azkar/hajj-and-umrah
+- /azkar/home-and-family
+- /azkar/on-the-journey
+- /azkar/refuge-and-safety
+- /azkar/returning-to-him
+- /azkar/rizq-and-barakah
+- /azkar/seeking-knowledge
+- /azkar/shifa-and-healing
+- /azkar/the-sacred-journey
+- /azkar/wind-and-rain
+- /blog
+- /blog/ayatul-kursi
+- /blog/best-islamic-app
+- /blog/best-islamic-app-in-urdu
+- /blog/best-prayer-times-app
+- /blog/best-quran-app
+- /blog/best-quran-memorization-app
+- /blog/best-ramadan-app
+- /blog/duas-before-sleeping
+- /blog/how-to-calculate-zakat
+- /blog/how-to-perform-wudu
+- /blog/how-to-pray-salah
+- /blog/how-to-wake-up-for-fajr
+- /blog/islam360-alternative
+- /blog/islamic-app-without-ads
+- /blog/muslim-pro-alternative
+- /blog/new-year-dua
+- /blog/new-year-goals-for-muslims-2027
+- /blog/ramadan-fasting-rules
+- /duas
+- /hadith
+- /hajj-umrah
+- /islamic-date-today
+- /laylatul-qadr
+- /namaz
+- /prayer-times
+- /quran
+- /tasbih
 
 ## Backlog (pick from the top; add new ideas at the bottom)
 - [ ] Roman Urdu + Hindi for dua-e-qunoot (only topic page left; its layout differs)
