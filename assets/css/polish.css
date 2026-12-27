@@ -1275,3 +1275,15 @@ img{content-visibility:visible;}
   .feature-card,.blog-card,.nm-card,.sc a,.jz a,.book,.cat,.qa-tile,.hp-card{box-shadow:0 8px 20px -16px rgba(var(--t-dk-rgb),.45) !important;}
   .sc a::after,.jz a::after,.nm-card::after,.qa-tile::after{display:none;}  /* hover sweeps never show on touch */
 }
+
+/* Header Download button (tablet and phone) */
+.site-header .nav-dl{color:#14210f;font-weight:700;border-color:rgba(255,240,200,.55);background:var(--gold-grad);box-shadow:0 8px 20px -8px rgba(212,175,55,.6),inset 0 1px 0 rgba(255,250,230,.6);}
+.site-header .nav-dl:hover{color:#14210f;background:var(--gold-grad);filter:brightness(1.06);}
+@media (max-width:380px){
+  .site-header .brand{font-size:.8rem;gap:7px;}
+  .site-header .brand-mark{width:30px;height:30px;}
+  .site-header .nav-dl{padding:8px 11px;font-size:.78rem;gap:5px;margin:0 4px 0 6px;}
+  .site-header .nav-dl span{display:inline;}
+}
+@media (max-width:345px){.site-header .nav-dl svg{display:none;}}
+@media (min-width:600px) and (max-width:1150px){.site-header .nav-dl{margin-left:auto;margin-right:10px;}}

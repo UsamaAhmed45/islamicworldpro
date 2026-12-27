@@ -2,6 +2,7 @@
    © 2026 UsamaBuilds. All rights reserved. */
 window.IWP_UR_MORE = {
   /* ---------------------------------------------------------------- home */
+  'Download': 'ڈاؤن لوڈ',
   'Download Islamic World Pro': 'اسلامک ورلڈ پرو ڈاؤن لوڈ کریں',
   'Free to use. Available for Android — the package is provided by the app team below.': 'استعمال کے لیے مفت۔ اینڈرائیڈ کے لیے دستیاب — پیکیج نیچے ایپ ٹیم کی طرف سے فراہم کیا گیا ہے۔',
   'Free to use. Available for Android.': 'استعمال کے لیے مفت۔ اینڈرائیڈ کے لیے دستیاب۔',
