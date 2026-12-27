@@ -20,6 +20,27 @@ Rules for every run
 - Test on a phone viewport (Playwright, Pixel 7) before pushing: no JS errors, no
   sideways scrolling, tools work.
 
+## Search work: Google AND Bing, every run
+Usama has both Google Search Console and Bing Webmaster Tools set up for the site.
+1. If a connector that reads Search Console or Bing data is available (for example
+   Windsor.ai), pull the last 7 and 28 days: queries and pages with clicks, impressions,
+   position. Read only. Work first on pages at position 5–20 with many impressions, and
+   put the week-on-week change in the report. If there is none, use the priorities below.
+2. Run `python3 tools/seo_check.py` before and after the day's work and fix what it finds
+   (title 5–70, description 25–160, one h1, canonical, lang, image alt text, JSON-LD,
+   duplicates). These are the errors Bing reports. privacy.html has two h1 (English and
+   Urdu) on purpose.
+3. After deploying, send the new and changed pages through IndexNow (Bing, Yandex). Stop
+   at the first rate limit and say how many were accepted.
+4. In the report, have separate short "Google" and "Bing" parts.
+
+Priorities from the Search Console export of 27 Dec 2026 (page: impressions in 24 h, position):
+hasbunallah-wa-nimal-wakeel 449, 9.0 · azkar 297, 8.4 · blog/new-year-in-islam 193, 6.3 ·
+blog/new-year-dua 169, 6.9 · rabbana-atina 165, 8.0 · azan-alarm 131, 7.0 ·
+blog/best-islamic-app 98, 13.5 · sehri-iftar-dua 73, 11.0 · rabbana-zalamna-anfusana 70, 7.7 ·
+blog/ramadan-2027-start-date 69, 7.9 · rabbi-zidni-ilma 69, 9.6 · dua-for-rizq 52, 12.8 ·
+azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
+
 ## Backlog (pick from the top; add new ideas at the bottom)
 - [ ] Roman Urdu + Hindi for dua-e-qunoot (only topic page left; its layout differs)
 - [ ] Urdu meanings for every dhikr on azkar/after-salah, through-the-day, on-the-journey,
@@ -70,3 +91,5 @@ Rules for every run
   sub-pages already have their own tools via azkar.js.)
 - 2026-12-27 (evening): "This hadith is explained in" (114 cited hadith) and "Related on
   Islamic World Pro" topic links added to 3,667 Sahih al-Bukhari pages via tools/hadith_related.py.
+- 2026-12-27 (night): Bing verified; alt text on 64+ images; 161 meta descriptions cut to
+  160 characters; 7,546 over-long titles (mostly hadith pages) cut to 70; tools/seo_check.py.
