@@ -46,3 +46,24 @@ a{color:inherit;text-decoration:none}
 .lp-langs a{color:#e6d3a3}
 @media(max-width:960px){.lp-grid{grid-template-columns:1fr;text-align:center}.lp-lead{margin:0 auto}.lp-cta{justify-content:center}.lp-feats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.lp-feats{grid-template-columns:1fr}.lp-arch{width:min(250px,66vw)}}
+/* clean look, same as the rest of the site */
+:root{--e:#0f6b3f;--e2:#0a4a2c;--g:#c69a2e;--g2:#e3c36a;--ink:#1c2b22;--soft:#54604f;--paper:#faf7ee;--card:#fff;--rule:#e2d9bd;--head:#0a4a2c;--band:linear-gradient(160deg,#0f6b3f,#0a4a2c)}
+html[data-theme="night"]{--e2:#0a3323;--ink:#e9e4d3;--soft:#b4b7a6;--paper:#0b1712;--card:#12241c;--rule:#25392e;--head:#f4ecd4;--band:linear-gradient(160deg,#104c34,#08281c);color-scheme:dark}
+@font-face{font-family:'Noto Nastaliq Urdu';src:url(/assets/fonts/NotoNastaliqUrdu-400.woff2?v=2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Noto Nastaliq Urdu';src:url(/assets/fonts/NotoNastaliqUrdu-600.woff2?v=2) format('woff2');font-weight:500 800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+body{background:var(--paper);color:var(--ink)}
+.lp-top{background:var(--e2);backdrop-filter:none;-webkit-backdrop-filter:none}
+.lp-lang nav{background:var(--card);border-color:var(--rule);box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.lp-lang nav a{color:var(--ink)}.lp-lang nav a:hover,.lp-lang nav a[aria-current]{background:rgba(198,154,46,.16);color:var(--head)}
+.lp-hero{background:var(--band);border-bottom:5px solid var(--g);padding:44px 0 0}
+.lp-hero .lp-grid{align-items:end}.lp-hero .lp-grid>div:first-child{padding-bottom:36px}
+.lp-badge{background:none;border:0;padding:0;color:var(--g2)}
+.lp-play{background:var(--g2);box-shadow:none;color:#14210f;border-radius:14px}
+.lp-arch{border-radius:34px 34px 0 0;aspect-ratio:auto;width:min(270px,68vw);height:330px;box-shadow:none;border:9px solid #0a0f0c;border-bottom:0}
+.lp-arch video{height:auto;object-fit:initial}
+.lp-sec{padding:44px 0}.lp-sec h2{color:var(--head)}.lp-sec .lp-ios{color:var(--soft)}
+.lp-f{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:none}
+.lp-f h3{color:var(--head)}.lp-f p,.lp-faq p{color:var(--soft)}
+.lp-dark{background:none}.lp-shots img{border:6px solid #0a0f0c}
+.lp-web a,.lp-faq details{background:var(--card);border-color:var(--rule);color:var(--head)}.lp-faq summary{color:var(--head)}
+.lp-foot{background:var(--e2);border-top:5px solid var(--g)}
