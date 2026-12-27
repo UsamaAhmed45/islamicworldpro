@@ -22,10 +22,10 @@ Rules for every run
 
 ## Search work: Google AND Bing, every run
 Usama has both Google Search Console and Bing Webmaster Tools set up for the site.
-1. If a connector that reads Search Console or Bing data is available (for example
-   Windsor.ai), pull the last 7 and 28 days: queries and pages with clicks, impressions,
-   position. Read only. Work first on pages at position 5–20 with many impressions, and
-   put the week-on-week change in the report. If there is none, use the priorities below.
+1. FREE ONLY: this is a free project for the Ummah with no budget. Never use, add or
+   suggest paid tools, plans, ads or connectors. Search data comes from the free exports
+   Usama sends; use the newest priorities below (pages at position 5–20 with many
+   impressions first).
 2. Run `python3 tools/seo_check.py` before and after the day's work and fix what it finds
    (title 5–70, description 25–160, one h1, canonical, lang, image alt text, JSON-LD,
    duplicates). These are the errors Bing reports. privacy.html has two h1 (English and
