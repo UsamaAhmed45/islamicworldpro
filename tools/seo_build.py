@@ -103,7 +103,7 @@ def better_desc(dsc, path):
     dsc = dsc.replace(' authentic adhkar and duas with Arabic text, transliteration, English meaning, repetition counts and references.',
                       ' authentic adhkar and duas with Arabic, transliteration, English meaning and references.')
     dsc = re.sub(r'\b1 authentic adhkar and duas\b', '1 authentic dua', dsc)
-    if len(dsc) <= 165:
+    if len(dsc) <= 160:
         return dsc
     # Hadith chapter: keep the factual lead, then a clean quote excerpt
     m = re.match(r'(.+? with English translation\.)\s*(.*)$', dsc)
