@@ -34,7 +34,14 @@ Usama has both Google Search Console and Bing Webmaster Tools set up for the sit
    at the first rate limit and say how many were accepted.
    Then use what is left of the limit on the "IndexNow queue" below, from the top, and
    delete each path from the queue once it returns 200 or 202.
-4. In the report, have separate short "Google" and "Bing" parts.
+4. The daily report is short, in simple English, in this order: (a) Clicks: clicks,
+   impressions and average position from the newest export, with its date, against the one
+   before; if there is no new export say so and never guess numbers; (b) Website: what was
+   updated today; (c) Google and Bing: what was sent, accepted or fixed; (d) App: 1-2 app
+   ideas that follow from what people search for (ideas only, the app code is not in this
+   repo); (e) Needs updating next; (f) To grow: one free thing Usama can do today.
+Export history: 25 Dec 04:00 - 26 Dec 03:00: 35 clicks, 3,687 impressions.
+26 Dec 06:00 - 27 Dec 05:00: 31 clicks, 3,880 impressions (mobile position 8.1, desktop 29.7).
 
 Priorities from the Search Console export of 27 Dec 2026 (page: impressions in 24 h, position):
 hasbunallah-wa-nimal-wakeel 449, 9.0 · azkar 297, 8.4 · blog/new-year-in-islam 193, 6.3 ·
