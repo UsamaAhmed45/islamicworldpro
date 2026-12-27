@@ -91,7 +91,7 @@
     if (nameEl && nameEl.textContent !== T(label[1])) nameEl.textContent = T(label[1]);
     if (timeEl) {
       // Urdu: keep the clock time as an isolated left-to-right run so the line never scrambles
-      var tt = UR ? '\u2066' + atStr + '\u2069 پر · ' + (hh ? hh + ' گھنٹے ' : '') + mm + ' منٹ باقی' : (window.IWPLANGX && window.IWPLANGX() !== 'en') ? '\u2066' + atStr + '\u2069' : 'at ' + atStr + ' · in ' + (hh ? hh + 'h ' : '') + mm + 'm';
+      var tt = UR ? '\u2066' + atStr + '\u2069 پر · ' + (hh ? hh + ' گھنٹے ' : '') + mm + ' منٹ باقی' : 'at ' + atStr + ' · in ' + (hh ? hh + 'h ' : '') + mm + 'm';
       if (timeEl.textContent !== tt) timeEl.textContent = tt;
       if (UR) { timeEl.setAttribute('data-i18n', ''); timeEl.dir = 'rtl'; } else if (timeEl.hasAttribute('data-i18n')) { timeEl.removeAttribute('data-i18n'); timeEl.removeAttribute('dir'); }
     }

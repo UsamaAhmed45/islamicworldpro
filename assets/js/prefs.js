@@ -1,7 +1,7 @@
 /* Islamic World Pro — theme & language preferences (like the app).
-   Themes: Light (default) · Dark
-   Languages: English + 8 (menus, home page, footer and common labels; Qur'an/Hadith pages
-   keep their own translation toggles). Saved in this browser only.
+   Themes: classic (default) · night · light · sky · terracotta
+   Languages: English · اردو (interface text; Qur'an/Hadith pages keep their own
+   translation toggles). Saved in this browser only.
    © 2026 UsamaBuilds. All rights reserved. */
 (function () {
   'use strict';
@@ -10,16 +10,13 @@
   function get(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 
-  /* two looks only: Light (the default) and Dark */
   var THEMES = [
-    ['classic', 'Light', 'روشن', '#0a4a2c'],
-    ['night', 'Dark', 'گہرا', '#0a3323']
+    ['classic', 'Classic', 'کلاسک', '#082a1d'],
+    ['night', 'Night', 'رات', '#06150e'],
+    ['light', 'Light', 'روشن', '#f6efdc'],
+    ['sky', 'Sky', 'آسمانی', '#0b2340'],
+    ['terracotta', 'Terracotta', 'ٹیراکوٹا', '#3a1a12']
   ];
-
-  var LANGS = [['en', 'English'], ['ur', 'اردو'], ['ar', 'العربية'], ['hi', 'हिन्दी'], ['bn', 'বাংলা'], ['id', 'Indonesia'], ['ms', 'Melayu'], ['tr', 'Türkçe'], ['fr', 'Français']];
-  var CUR = 'en';
-  function known(l) { return LANGS.some(function (x) { return x[0] === l; }) ? l : 'en'; }
-  function T(en) { var L = window.IWP_L && window.IWP_L[CUR]; return (L && (L[en] || L[norm(en)])) || (CUR === 'ur' ? UR[en] || UR[norm(en)] : null); }
 
   /* ------------------------------------------------------------ Urdu strings */
   var UR = {
@@ -67,6 +64,7 @@
     // prefs panel
     'Theme': 'تھیم', 'Language': 'زبان'
   };
+  var HERO_H1_UR = 'روزمرہ مسلم زندگی کے لیے <span class="text-gold">بہترین اسلامی ایپ</span>';
 
   var SEL = [
     '.slide-tab .ml', '.slide-tab', '.nav-cta', '.nav-cta .cta-long', '.nav-feature span',
@@ -83,10 +81,9 @@
     '.expanding-card-label', '.expanding-card-desc', '.swipe-stack-hint', 'li.small-muted', 'p.small-muted', '.qh-popular', '.today-type', '.today-tr',
     '.cat strong', '.cat small', '.cat .count', '.book strong', '.book small', '.t-chips button', '.tasbih button', '.pt-note', '.tb-btn',
     '.nm-hint', '.nd-hint', '.nd-nav button', '.daily-post-type', '.daily-post-translation', '.daily-post-source', '.today-src', '#hpGreg', '#ptGreg', 'span.small-muted', '.empty', '.skip-link',
-    '.hm h1 span', '.hm-b', '.hm-b span', '.hm-ck span', '.hm-t b', '.hm-t span', '.hm a', '.hm .k', '.hm th', '.hm td', '.hm td span', '.accordion-q span:first-child', '.accordion-a-inner', '.hub-strip a', '.seo-links a', '.site-footer a:not(.brand)', '.site-footer p',
     '.section-dark p', '.cta-band .btn', '.hp-cta p', 'p', 'small', '.attrib a', '.swipe-card p', '.expanding-card-title'
   ].join(',');
-  var NOT = '.site-header .nav-links a.slide-tab .ico, .iwp-prefs, .iwp-prefs-inline, [lang="ar"]:not(html), .arabic, .ar, .b-ar, .nm-ar, #nxName, #hpName, #hpTime, #hpLine';
+  var NOT = '.site-header .nav-links a.slide-tab .ico, .iwp-prefs, .iwp-prefs-inline, [lang="ar"], .arabic, .ar, .b-ar, .nm-ar, #nxName, #hpName, #hpTime, #heroTitle, .hero-play, #hpLine';
   function norm(t) { return t.replace(/\s+/g, ' ').trim(); }
   var PAT = [
     [/^(\d[\d,]*) adhkar$/, '$1 اذکار'], [/^1 dhikr$/, '۱ ذکر'],
@@ -94,14 +91,8 @@
     [/^Round (\d+)$/, 'دور $1'], [/^([\d,]+) km \(([\d,]+) mi\) to the Ka‘bah$/, 'کعبہ تک $1 کلومیٹر ($2 میل)'], [/^(\d+) ayahs$/, '$1 آیات']
   ];
   function tr(en) {
-    var v = T(en);
+    var v = UR[en] || UR[norm(en)];
     if (v) return v;
-    if (CUR !== 'ur') {
-      // "27 December 2026" / "Sunday, 27 December 2026" in the reader's own language
-      var dm = en.match(/^(?:([A-Z][a-z]+day),? )?(\d{1,2} [A-Z][a-z]+ \d{4})$/), dt = dm && new Date(dm[2] + ' 12:00');
-      if (dt && !isNaN(dt)) try { return dt.toLocaleDateString(CUR === 'ar' ? 'ar-u-nu-latn-ca-gregory' : CUR + '-u-ca-gregory', { day: 'numeric', month: 'long', year: 'numeric', weekday: dm[1] ? 'long' : undefined }); } catch (e) {}
-      return null;
-    }
     for (var i = 0; i < PAT.length; i++) if (PAT[i][0].test(en)) return en.replace(PAT[i][0], PAT[i][1]);
     var MO = { January: 'جنوری', February: 'فروری', March: 'مارچ', April: 'اپریل', May: 'مئی', June: 'جون', July: 'جولائی', August: 'اگست', September: 'ستمبر', October: 'اکتوبر', November: 'نومبر', December: 'دسمبر',
       Monday: 'پیر', Tuesday: 'منگل', Wednesday: 'بدھ', Thursday: 'جمعرات', Friday: 'جمعہ', Saturday: 'ہفتہ', Sunday: 'اتوار' };
@@ -140,7 +131,7 @@
       var raw = tn.nodeValue, cur = norm(raw);
       // text changed by the page since we last looked → that is the new English
       if (el.dataset.en == null || (cur !== el.dataset.en && cur !== el.dataset.ur)) el.dataset.en = cur;
-      var en = el.dataset.en, ur = lang !== 'en' && !mixed(el, tn) ? tr(en) : null;
+      var en = el.dataset.en, ur = lang === 'ur' && !mixed(el, tn) ? tr(en) : null;
       var lead = raw.match(/^\s*/)[0], trail = raw.match(/\s*$/)[0];
       if (ur) { el.dataset.ur = ur; if (cur !== ur) tn.nodeValue = lead + ur + trail; el.setAttribute('data-i18n', ''); }
       else if (el.hasAttribute('data-i18n')) { if (cur !== en) tn.nodeValue = lead + en + trail; el.removeAttribute('data-i18n'); }
@@ -176,7 +167,7 @@
   // content that pages render later (daily posts, lists, dialogs) is translated as it appears
   var mo = null, pend = [], timer = 0;
   function watch(lang) {
-    if (lang === 'en') { if (mo) { mo.disconnect(); mo = null; } return; }
+    if (lang !== 'ur') { if (mo) { mo.disconnect(); mo = null; } return; }
     if (mo || !window.MutationObserver) return;
     mo = new MutationObserver(function (list) {
       for (var i = 0; i < list.length; i++) for (var k = 0; k < list[i].addedNodes.length; k++) {
@@ -184,34 +175,35 @@
       }
       if (!timer && pend.length) timer = setTimeout(function () {
         timer = 0; var batch = pend; pend = [];
-        if (CUR === 'en') return;
-        batch.forEach(function (n) { if (n.isConnected) translateIn(n, CUR); });
+        if (root.dataset.lang !== 'ur') return;
+        batch.forEach(function (n) { if (n.isConnected) translateIn(n, 'ur'); });
       }, 120);
     });
     mo.observe(d.body, { childList: true, subtree: true });
   }
   function applyLang(lang) {
-    lang = CUR = known(lang);
     root.dataset.lang = lang;
-    root.setAttribute('lang', lang);
-    if (lang !== 'en' && !(window.IWP_L && window.IWP_L[lang])) loadLang(lang);
+    root.setAttribute('lang', lang === 'ur' ? 'ur' : 'en');
     if (lang === 'ur' && !window.IWP_UR_MORE) { loadMore(); }
     translateIn(d, lang);
     translateMeta(lang);
     translateHtml(lang);
     watch(lang);
+    var h1 = d.getElementById('heroTitle');
+    if (h1) {
+      if (h1.dataset.enHtml == null) h1.dataset.enHtml = h1.innerHTML;
+      if (lang === 'ur') { h1.innerHTML = HERO_H1_UR; h1.setAttribute('data-i18n', ''); }
+      else { h1.innerHTML = h1.dataset.enHtml; h1.removeAttribute('data-i18n'); }
+    }
+    d.querySelectorAll('.hero-play span').forEach(function (s) {
+      if (s.dataset.enHtml == null) s.dataset.enHtml = s.innerHTML;
+      if (lang === 'ur') { s.innerHTML = 'گوگل پلے سے حاصل کریں'; s.setAttribute('data-i18n', ''); }
+      else { s.innerHTML = s.dataset.enHtml; s.removeAttribute('data-i18n'); }
+    });
     paintPanels();
     try { d.dispatchEvent(new CustomEvent('iwp:lang', { detail: lang })); } catch (e) {}
     // nav highlight and other measured layouts re-measure for the new text widths
     setTimeout(function () { window.dispatchEvent(new Event('resize')); }, 60);
-  }
-  var asked = {};
-  function loadLang(l) {
-    if (asked[l]) return; asked[l] = 1;
-    var s = d.createElement('script');
-    s.src = '/assets/js/lang/' + l + '.js?v=20261228a'; s.async = true;
-    s.onload = function () { if (CUR === l) applyLang(l); };
-    d.head.appendChild(s);
   }
   var moreLoading = false;
   function loadMore() {
@@ -226,9 +218,8 @@
     d.head.appendChild(s);
   }
   // for page scripts that write text on the fly (prayer countdowns etc.)
-  window.IWPLANGX = function () { return CUR; };
   window.IWPLANG = function () { return root.dataset.lang === 'ur' ? 'ur' : 'en'; };
-  window.IWPT = function (s) { return CUR !== 'en' && tr(s) ? tr(s) : s; };
+  window.IWPT = function (s) { return root.dataset.lang === 'ur' && tr(s) ? tr(s) : s; };
 
   function applyTheme(t) {
     if (!THEMES.some(function (x) { return x[0] === t; })) t = 'classic';
@@ -236,6 +227,9 @@
     var meta = d.querySelector('meta[name="theme-color"]');
     var c = THEMES.filter(function (x) { return x[0] === t; })[0][3];
     if (meta) meta.setAttribute('content', c);
+    if (window.IWPBF && window.IWPBF.setColors) {
+      if (t === 'light') window.IWPBF.setColors('#1b5e20', '#c79b3b'); else window.IWPBF.setColors('#FAF3DF', '#D4AF37');
+    }
     paintPanels();
   }
 
@@ -244,26 +238,28 @@
   var PAL = '<span class="ipb-sw ip-sw" aria-hidden="true"></span><span class="ipb-lang">EN</span>' +
     '<svg class="ipb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
   function panelHTML() {
+    var lang = get(KEY_L, 'en');
     return '<h6 class="ip-title">Theme</h6><div class="ip-themes" role="group" aria-label="Theme">' +
       THEMES.map(function (t) {
-        return '<button type="button" class="ip-theme" data-theme-pick="' + t[0] + '" aria-pressed="false"><span class="ip-sw ' + t[0] + '"></span><span>' + t[1] + '</span></button>';
+        return '<button type="button" class="ip-theme" data-theme-pick="' + t[0] + '" aria-pressed="false"><span class="ip-sw ' + t[0] + '"></span><span>' + (lang === 'ur' ? t[2] : t[1]) + '</span></button>';
       }).join('') + '</div>' +
       '<h6 class="ip-title">Language</h6><div class="ip-langs" role="group" aria-label="Language">' +
-      LANGS.map(function (l) { return '<button type="button" class="ip-lang" data-lang-pick="' + l[0] + '" lang="' + l[0] + '" aria-pressed="false">' + l[1] + '</button>'; }).join('') + '</div>';
+      '<button type="button" class="ip-lang" data-lang-pick="en" lang="en" aria-pressed="false">English</button>' +
+      '<button type="button" class="ip-lang" data-lang-pick="ur" lang="ur" aria-pressed="false">اردو</button></div>';
   }
   var panel = null, btn = null, inline = null;
   function paintPanels() {
-    var t = get(KEY_T, 'classic') === 'night' ? 'night' : 'classic', l = known(get(KEY_L, 'en'));
+    var t = get(KEY_T, 'classic'), l = get(KEY_L, 'en');
     d.querySelectorAll('.ipb-sw').forEach(function (sw) { sw.className = 'ipb-sw ip-sw ' + t; });
-    d.querySelectorAll('.ipb-lang').forEach(function (x) { x.textContent = l === 'ur' ? 'اردو' : l === 'ar' ? 'عربي' : l === 'hi' ? 'हिन्दी' : l === 'bn' ? 'বাংলা' : l.toUpperCase(); x.lang = l; });
+    d.querySelectorAll('.ipb-lang').forEach(function (x) { x.textContent = l === 'ur' ? 'اردو' : 'EN'; x.lang = l; });
     d.querySelectorAll('[data-theme-pick]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.themePick === t); });
     d.querySelectorAll('[data-lang-pick]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.langPick === l); });
     d.querySelectorAll('.ip-theme span:last-child').forEach(function (s, i) {
-      var th = THEMES[i % THEMES.length]; s.textContent = T(th[1]) || th[1];
+      var th = THEMES[i % THEMES.length]; s.textContent = l === 'ur' ? th[2] : th[1];
     });
     d.querySelectorAll('.ip-title').forEach(function (h) {
       var en = h.dataset.en || h.textContent; h.dataset.en = en;
-      h.textContent = T(en) || en;
+      h.textContent = l === 'ur' && UR[en] ? UR[en] : en;
     });
   }
   function build() {
@@ -337,7 +333,7 @@
   function init() {
     build();
     applyTheme(get(KEY_T, 'classic'));
-    if (known(get(KEY_L, 'en')) !== 'en') applyLang(get(KEY_L, 'en')); else paintPanels();
+    if (get(KEY_L, 'en') === 'ur') applyLang('ur'); else paintPanels();
     // other tabs
     window.addEventListener('storage', function (e) {
       if (e.key === KEY_T) applyTheme(get(KEY_T, 'classic'));
