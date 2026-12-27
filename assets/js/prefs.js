@@ -10,12 +10,10 @@
   function get(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 
+  /* two looks only: Light (the default) and Dark */
   var THEMES = [
-    ['classic', 'Classic', 'کلاسک', '#082a1d'],
-    ['night', 'Night', 'رات', '#06150e'],
-    ['light', 'Light', 'روشن', '#f6efdc'],
-    ['sky', 'Sky', 'آسمانی', '#0b2340'],
-    ['terracotta', 'Terracotta', 'ٹیراکوٹا', '#3a1a12']
+    ['classic', 'Light', 'روشن', '#0a4a2c'],
+    ['night', 'Dark', 'گہرا', '#0a3323']
   ];
 
   /* ------------------------------------------------------------ Urdu strings */
@@ -249,7 +247,7 @@
   }
   var panel = null, btn = null, inline = null;
   function paintPanels() {
-    var t = get(KEY_T, 'classic'), l = get(KEY_L, 'en');
+    var t = get(KEY_T, 'classic') === 'night' ? 'night' : 'classic', l = get(KEY_L, 'en');
     d.querySelectorAll('.ipb-sw').forEach(function (sw) { sw.className = 'ipb-sw ip-sw ' + t; });
     d.querySelectorAll('.ipb-lang').forEach(function (x) { x.textContent = l === 'ur' ? 'اردو' : 'EN'; x.lang = l; });
     d.querySelectorAll('[data-theme-pick]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.themePick === t); });

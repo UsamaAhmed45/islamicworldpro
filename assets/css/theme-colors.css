@@ -1,0 +1,61 @@
+/* Islamic World Pro — site colours only (Light and Dark), same palette as the Privacy page.
+   No layout, no size, no hidden element: colours, backgrounds, borders and shadows only. */
+:root{--th-em:#0f6b3f;--th-em2:#0a4a2c;--th-gold:#c69a2e;--th-gold2:#e3c36a;--th-ink:#1c2b22;--th-soft:#54604f;--th-paper:#faf7ee;--th-paper2:#f3edd9;--th-card:#fff;--th-rule:#e2d9bd;--th-head:#0a4a2c;--th-link:#0f6b3f;--th-label:#8a6714;--th-band:linear-gradient(160deg,#0f6b3f 0%,#0a4a2c 100%)}
+html[data-theme="night"]{--th-em:#11573a;--th-em2:#0a3323;--th-ink:#e9e4d3;--th-soft:#b4b7a6;--th-paper:#0b1712;--th-paper2:#11211a;--th-card:#12241c;--th-rule:#25392e;--th-head:#f4ecd4;--th-link:#e3c36a;--th-label:#e3c36a;--th-band:linear-gradient(160deg,#104c34 0%,#08281c 100%);color-scheme:dark}
+html{background:var(--th-paper) !important}
+html body:not(#x){background:var(--th-paper) !important;color:var(--th-ink)}
+html body:not(#x) .section-light,html body:not(#x) .section-panel,html body:not(#x) .hub-body{background:transparent !important}
+html body:not(#x) .article-wrap,html body:not(#x) main{background-color:transparent !important}
+/* green bands with the gold edge */
+html body:not(#x) .site-header{background:var(--th-em2) !important}
+html body:not(#x) .site-header .nav{background:rgba(255,255,255,.06) !important;border-color:rgba(255,255,255,.14) !important;box-shadow:none !important}
+html body:not(#x) .gx-hero,html body:not(#x) .page-hero,html body:not(#x) .hub-hero,html body:not(#x) .pt-hero,html body:not(#x) .q-hero,html body:not(#x) .article-hero{background:var(--th-band) !important;box-shadow:inset 0 -5px 0 var(--th-gold) !important}
+html body:not(#x) .section-dark,html body:not(#x) .gx-dark,html body:not(#x) .cta-band,html body:not(#x) #download .cta-band{background:var(--th-band) !important}
+html body:not(#x) .section-dark,html body:not(#x) .gx-dark{box-shadow:inset 0 5px 0 var(--th-gold),inset 0 -5px 0 var(--th-gold) !important}
+html body:not(#x) .site-footer{background:var(--th-em2) !important;box-shadow:inset 0 5px 0 var(--th-gold) !important}
+html body:not(#x) .gx-cell.dark,html body:not(#x) .gx-feature.dark,html body:not(#x) .iwp-today .today-card,html body:not(#x) .today-hero{background:var(--th-band) !important}
+html body:not(#x) .pt-next{background:var(--th-band) !important}
+html body:not(#x) .pt-next h2{color:#fff !important}
+/* flat gold buttons */
+html body:not(#x) .btn-gold,html body:not(#x) .gx-play,html body:not(#x) .nav-cta,html body:not(#x) .site-header .nav-dl,html body:not(#x) .hero-play{background:var(--th-gold2) !important;color:#14210f !important;box-shadow:none !important;border-color:transparent !important}
+html body:not(#x) .btn-line-dark{background:var(--th-card) !important;border-color:var(--th-rule) !important;color:var(--th-head) !important;box-shadow:none !important}
+/* white cards, fine cream border, no glow */
+html body:not(#x) .section-light .card,html body:not(#x) .feature-card,html body:not(#x) .blog-card,html body:not(#x) .gx-cell:not(.dark),html body:not(#x) .dd-card,html body:not(#x) .qa-tile,html body:not(#x) .hp-card,html body:not(#x) .dua-card,html body:not(#x) .az-card,html body:not(#x) .q-card,html body:not(#x) .surah-card,html body:not(#x) .hub-card,html body:not(#x) .mode-card,html body:not(#x) .pt-card,html body:not(#x) .pt-list,html body:not(#x) .accordion-item,html body:not(#x) .gx-compare,html body:not(#x) .gx-compare table,html body:not(#x) .value-card,html body:not(#x) .install-card,html body:not(#x) .nm-card,html body:not(#x) .name-card,html body:not(#x) .swipe-card{background:var(--th-card) !important;border-color:var(--th-rule) !important;box-shadow:0 0 0 1px var(--th-rule) !important}
+html body:not(#x) .accordion-q{color:var(--th-head) !important}
+html body:not(#x) .accordion-a-inner{color:var(--th-soft) !important}
+html body:not(#x) .gx-compare thead th:not(.us){background:var(--th-paper2) !important;color:var(--th-head) !important}
+html body:not(#x) .gx-compare thead th.us{background:var(--th-em2) !important;color:#fff !important}
+html body:not(#x) .gx-compare th,html body:not(#x) .gx-compare td{border-color:var(--th-rule) !important}
+/* text on paper */
+html body:not(#x) :is(.section-light,.section-panel,.hub-body,.article-body) :is(h1,h2,h3):not(.cta-band *):not(.gx-cell.dark *):not(.pt-next *):not(.today-card *):not(.expanding-card *){color:var(--th-head)}
+html body:not(#x) .section-light .eyebrow{background:var(--th-paper2) !important;border-color:var(--th-rule) !important;color:var(--th-label) !important;box-shadow:none !important}
+html body:not(#x) .cta-band .eyebrow,html body:not(#x) .section-dark .eyebrow,html body:not(#x) .gx-dark .eyebrow,html body:not(#x) .page-hero .eyebrow,html body:not(#x) .hub-hero .eyebrow{background:rgba(255,255,255,.08) !important;border-color:rgba(255,255,255,.18) !important;color:var(--th-gold2) !important}
+html body:not(#x) .hp-card .hp-count{background:var(--th-em2) !important;box-shadow:none !important}
+html body:not(#x) .hp-card .hp-toggle{background:var(--th-paper2) !important}
+html body:not(#x) .hp-card .hp-toggle button[aria-pressed="true"],html body:not(#x) .seg button[aria-pressed="true"],html body:not(#x) .seg button.active,html body:not(#x) .filter-chips button.active,html body:not(#x) .filter-chips button[aria-pressed="true"]{background:var(--th-em) !important;color:#fff !important}
+html body:not(#x) .hd-toolbar,html body:not(#x) .qr-toolbar{background:var(--th-paper2) !important;border-color:var(--th-rule) !important}
+html body:not(#x) .qr-hero{background:var(--th-band) !important;box-shadow:inset 0 -5px 0 var(--th-gold) !important}
+html body:not(#x) .section-dark .feature-card,html body:not(#x) .gx-dark .feature-card{background:rgba(255,255,255,.07) !important;box-shadow:0 0 0 1px rgba(255,255,255,.16) !important}
+html body:not(#x) .page-hero .small-muted,html body:not(#x) .page-hero .small-muted a{color:rgba(255,255,255,.82) !important}
+html body:not(#x) .header-inner .eyebrow{color:var(--th-gold2) !important;background:none !important;border-color:transparent !important}
+html body:not(#x) .crumbs-light a,html body:not(#x) .accordion-a-inner a,html body:not(#x) .swipe-card-index,html body:not(#x) .nm-n,html body:not(#x) .dhikr-top .reps,html body:not(#x) .ayah-key,html body:not(#x) .ayah-end,html body:not(#x) .qr-page .rn,html body:not(#x) .section-light article>p>a{color:var(--th-label) !important}
+/* dark: words that were still dark green on a dark page */
+html[data-theme="night"] body:not(#x) :is(.dd-card .ar,.section-light article>h3,.gx-phone figcaption,figcaption){color:var(--th-head) !important}
+html[data-theme="night"] body:not(#x) :is(.dd-card .en,.dd-card .en em,.dd-card .rf,.gx-yes){color:var(--th-ink) !important}
+html[data-theme="night"] body:not(#x) :is(.dd-date a,.dd-card .rf a,.gx-cell:not(.dark) .gx-link,.gx-note a,.section-light p>a:not(.btn):not(.eyebrow)){color:var(--th-link) !important}
+html[data-theme="night"] body:not(#x) .article-body p[lang="ar"],html[data-theme="night"] body:not(#x) .article-body p[dir="rtl"]{color:var(--th-head) !important}
+html[data-theme="night"] body:not(#x) .no-list li,html[data-theme="night"] body:not(#x) .lede,html[data-theme="night"] body:not(#x) .contact-card{background:var(--th-card) !important;border-color:var(--th-rule) !important;color:var(--th-ink) !important}
+html[data-theme="night"] body:not(#x) .wrap b{color:var(--th-link) !important}
+html[data-theme="night"] body:not(#x) .section-light div[style*="background:rgba(255,255,255"],html[data-theme="night"] body:not(#x) .section-light div[style*="background:#fff"]{background:var(--th-card) !important;border-color:var(--th-rule) !important}
+html body:not(#x) .t-dial .t-of{color:#14210f !important}
+/* language landing pages */
+html body:not(#x) .lp-top{background:var(--th-em2) !important}
+html body:not(#x) .lp-hero{background:var(--th-band) !important;box-shadow:inset 0 -5px 0 var(--th-gold)}
+html body:not(#x) .lp-dark{background:var(--th-band) !important}
+html body:not(#x) .lp-foot{background:var(--th-em2) !important}
+html body:not(#x) .lp-play{background:var(--th-gold2) !important;box-shadow:none !important}
+html body:not(#x) .lp-f,html body:not(#x) .lp-web a,html body:not(#x) .lp-faq details{background:var(--th-card) !important;border-color:var(--th-rule) !important;box-shadow:none !important;color:var(--th-head) !important}
+html body:not(#x) .lp-sec:not(.lp-dark) h2,html body:not(#x) .lp-f h3,html body:not(#x) .lp-faq summary{color:var(--th-head) !important}
+html body:not(#x) .lp-f p,html body:not(#x) .lp-faq p{color:var(--th-soft) !important}
+html body:not(#x) .qh-hero{background:var(--th-band) !important;box-shadow:inset 0 -5px 0 var(--th-gold) !important}
+html[data-theme="night"] body:not(#x) .section-light div>p[style*="font-weight"]{color:var(--th-head) !important}
