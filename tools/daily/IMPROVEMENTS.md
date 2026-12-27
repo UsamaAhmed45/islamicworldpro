@@ -21,27 +21,32 @@ Rules for every run
   sideways scrolling, tools work.
 
 ## Backlog (pick from the top; add new ideas at the bottom)
-- [ ] Roman Urdu + Hindi meaning sections on the 21 topic dua pages (duas/dua-for-*.html,
-      dua-before-eating, dua-e-qunoot, dua-for-travelling)
+- [ ] Roman Urdu + Hindi for dua-e-qunoot (only topic page left; its layout differs)
 - [ ] Urdu meanings for every dhikr on azkar/after-salah, through-the-day, on-the-journey,
       refuge-and-safety, home-and-family and the other azkar sub-pages that lack them
-- [ ] Prayer-times city pages that rank badly on desktop (medina 47, karachi 26,
+- [ ] (Ramadan + Jumu'ah FAQs added to all 109 on 2026-12-27; still to do: longer unique city
+      text) Prayer-times city pages that rank badly on desktop (medina 47, karachi 26,
       islamabad 21, cairo 22, istanbul 21, dhaka 18): unique, accurate city content
       (Ramadan 2027 approximate Sehri/Iftar ranges, local calculation method, Jumu'ah note,
       Qibla bearing computed from coordinates), FAQ schema, links to nearby cities
-- [ ] New dua pages for high-search duas with no page yet (check duas/ first), e.g.
-      dua after adhan, dua when entering/leaving the toilet, dua for new clothes,
-      dua when angry already exists — verify each before creating
-- [ ] Durood Ibrahimi page (Arabic, Urdu, Roman Urdu, English; Sahih al-Bukhari 3370)
-- [ ] Ramadan 2027 countdown on /ramadan and the homepage (days to 8 Feb 2027, subject
-      to moon sighting)
-- [ ] /islamic-date-today: Hijri-Gregorian converter and the upcoming key dates of 1448
-- [ ] Add dua-tools (save/copy/WhatsApp/count) to azkar sub-pages and /ramadan-duas
-- [ ] Internal links: "Related duas" blocks between topic dua pages and Qur'anic dua pages
-- [ ] Image alt text, missing width/height, lazy-loading audit across top pages
-- [ ] Breadcrumb schema on pages that lack it; check all JSON-LD parses site-wide
-- [ ] 404 page: search box and links to the most visited pages
+- [ ] More dua pages with no page yet (check duas/ first): dua for entering home, dua for
+      looking in the mirror, dua when it thunders, dua for a new baby (tahnik), dua for
+      visiting graves, dua for istikhara already in azkar — verify each before creating
 - [ ] Accessibility: buttons with aria-labels, colour contrast on chips and links
+- [ ] Urdu meanings for every Ramadan dua on /ramadan-duas (some have Urdu, none have
+      Roman Urdu/Hindi) and a "Ramadan duas" printable PDF-style section
+- [ ] Ramadan countdown on the 10 biggest prayer-times city pages (Karachi, Lahore, Dhaka,
+      London, Dubai, Doha, Riyadh, Cairo, Istanbul, Jakarta) linking to their 29-day table
+- [ ] Laylatul Qadr: "odd nights 2027" calendar with dates (21, 23, 25, 27, 29 Ramadan →
+      expected evenings), computed from 8 Feb start, labelled approximate
+- [ ] Ayatul Kursi / Four Quls / Surah Mulk audio-and-meaning landing pages: check /quran
+      and /blog first; add Roman Urdu + Hindi meaning blocks where pages exist
+- [ ] Zakat calculator page (gold/silver nisab inputs entered by the user, no live prices
+      claimed) linking to /blog/how-to-calculate-zakat — Ramadan is peak zakat season
+- [ ] HowTo schema on /blog/how-to-perform-wudu and /blog/how-to-pray-salah steps
+- [ ] Hindi (hi/) and Urdu (ur/) landing pages: link the 7 new everyday dua pages
+- [ ] Eid al-Fitr 2027 page (expected ~9 March): Eid prayer method, takbirat, Sunnahs,
+      Eid greetings — check PLAN.md row 18 first; if reserved, only add tools/links
 
 ## Done log
 - 2026-12-26: 41 dua/azkar titles and descriptions rewritten; cut-off descriptions fixed.
@@ -49,3 +54,12 @@ Rules for every run
   pages; dua-tools.js (save, copy, WhatsApp, share, counter, streak) on all 36 dua pages;
   saved duas on /duas; full Urdu for morning (19) and evening (18) azkar; Namaz e Janaza
   Thana, Durood, Urdu and Roman Urdu; popular-duas links on the homepage and /azkar.
+- 2026-12-27 (run 2): 7 new dua pages (Durood Ibrahimi, dua after adhan, after wudu, waking
+  up, toilet, new clothes, sneezing) with Urdu/Roman Urdu/Hindi + FAQ schema, linked from
+  /duas, site map, homepage and 4 guides; Urdu, Roman Urdu and Hindi meanings for all 61 duas
+  on 20 topic dua pages + Urdu FAQ each; themed "Related duas" on 43 dua pages; Ramadan 2027
+  countdown (add-to-calendar .ics, share) on homepage, /ramadan, /ramadan-duas,
+  /islamic-date-today; dua tools on /ramadan-duas; 404 search + absolute asset paths;
+  Ramadan Sehri/Iftar + Jumu'ah FAQs (visible + schema) on 109 city pages; image
+  width/height on /videos; privacy breadcrumb. (Hijri converter already existed; azkar
+  sub-pages already have their own tools via azkar.js.)
