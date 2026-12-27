@@ -50,6 +50,31 @@
       var d = c.dataset;
       out.push({ el: c, key: d.key, title: d.title, ar: d.ar || '', lit: d.lit || '', en: d.en || '', ur: d.ur || '' });
     });
+    /* topic pages (dua for debt, rain, …): an h3 followed by the Arabic, transliteration, English and reference */
+    if (!out.length) {
+      var n = 0;
+      document.querySelectorAll('main h2, main h3, section h2, section h3').forEach(function (h3) {
+        var first = h3.nextElementSibling;
+        if (!first || first.tagName !== 'P' || first.getAttribute('lang') !== 'ar') return;
+        var last = first, en = null, lit = null, ur = null, el = first;
+        while (el && !/^H[1-3]$/.test(el.tagName) && el.tagName === 'P') {
+          last = el;
+          if (!lit && el.querySelector('em') && !el.getAttribute('lang')) lit = el;
+          if (!en && !el.getAttribute('lang') && (/^English:/.test(txt(el)) || /^[“"]/.test(txt(el)))) en = el;
+          if (!ur && el.getAttribute('lang') === 'ur') ur = el;
+          el = el.nextElementSibling;
+        }
+        if (h3.dataset.dtDone) return; h3.dataset.dtDone = 1;
+        var box = document.createElement('div');
+        last.parentNode.insertBefore(box, last.nextSibling);
+        n++;
+        out.push({
+          el: box, key: 'p' + location.pathname.replace(/\.html$/, '') + '#' + n,
+          title: txt(h3).replace(/^\d+\.\s*/, ''),
+          ar: txt(first), lit: txt(lit), en: txt(en).replace(/^English:\s*/, ''), ur: txt(ur)
+        });
+      });
+    }
     return out;
   }
 
