@@ -59,3 +59,12 @@ html body:not(#x) .lp-sec:not(.lp-dark) h2,html body:not(#x) .lp-f h3,html body:
 html body:not(#x) .lp-f p,html body:not(#x) .lp-faq p{color:var(--th-soft) !important}
 html body:not(#x) .qh-hero{background:var(--th-band) !important;box-shadow:inset 0 -5px 0 var(--th-gold) !important}
 html[data-theme="night"] body:not(#x) .section-light div>p[style*="font-weight"]{color:var(--th-head) !important}
+
+/* Night theme: Arabic, Urdu and city text that kept its light-theme colour (28 Dec 2026) */
+html[data-theme="night"] body:not(#x) .az-guide [lang="ar"],html[data-theme="night"] body:not(#x) .ayah-arabic-lg{color:#f3ead2 !important}
+html[data-theme="night"] body:not(#x) .az-guide [lang="ur"]{color:#e0d6ba !important}
+html[data-theme="night"] body:not(#x) .city-facts p,html[data-theme="night"] body:not(#x) .city-facts li,html[data-theme="night"] body:not(#x) .city-facts td{color:#cfc5a8 !important}
+html[data-theme="night"] body:not(#x) .az-guide details{background:#0f2219 !important;border-color:rgba(201,150,46,.35) !important}
+html[data-theme="night"] body:not(#x) .az-guide summary,html[data-theme="night"] body:not(#x) .city-facts th{color:#f3ead2 !important}
+html[data-theme="night"] body:not(#x) .city-facts details{background:#0f2219 !important;border-color:rgba(201,150,46,.35) !important}
+html[data-theme="night"] body:not(#x) .city-facts summary{color:#f3ead2 !important}
