@@ -23,8 +23,9 @@ Rules for every run
 ## Search work: Google AND Bing, every run
 Usama has both Google Search Console and Bing Webmaster Tools set up for the site.
 1. FREE ONLY: this is a free project for the Ummah with no budget. Never use, add or
-   suggest paid tools, plans, ads or connectors. Search data comes from the free exports
-   Usama sends; use the newest priorities below (pages at position 5–20 with many
+   suggest paid tools, plans, ads or connectors. Search data comes from the daily check in
+   tools/daily/SEARCH.md (newest entry first) or the free exports Usama sends; use the newest
+   priorities there or below (pages at position 5–20 with many
    impressions first).
 2. Run `python3 tools/seo_check.py` before and after the day's work and fix what it finds
    (title 5–70, description 25–160, one h1, canonical, lang, image alt text, JSON-LD,
@@ -63,6 +64,11 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
 (Empty: all 84 paths were accepted by Bing with status 200 on 2026-12-28, evening. Add new or rate-limited paths here.)
 
 ## Backlog (pick from the top; add new ideas at the bottom)
+- [ ] FIRST (28-day data: 9,607 impressions, 5 clicks): /prayer-times/lahore (2,023 at 27.3), karachi, dhaka, islamabad,
+      multan, riyadh, mecca, jeddah: today's five times readable at once at the top, Urdu names and an Urdu answer line,
+      real searches in h2/FAQ ("fajr time", "isha namaz time", "maghrib time"), links from /prayer-times and nearby cities
+- Do not change titles of /azkar, morning/evening azkar, Hasbunallah, Rabbana Atina or Sabr Ki Dua before 18 Jan 2027:
+  they were changed or settled on 28 Dec 2026 and need time to show a result
 - [ ] (after-salah done 2026-12-28) Urdu meanings for every dhikr on through-the-day, on-the-journey,
       refuge-and-safety, home-and-family and the other azkar sub-pages that lack them
 - [ ] (Ramadan + Jumu'ah FAQs added to all 109 on 2026-12-27; still to do: longer unique city
