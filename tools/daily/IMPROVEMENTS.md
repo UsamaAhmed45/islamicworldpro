@@ -51,90 +51,7 @@ blog/ramadan-2027-start-date 69, 7.9 · rabbi-zidni-ilma 69, 9.6 · dua-for-rizq
 azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
 
 ## IndexNow queue (paths not yet accepted; 10-20 a day)
-- /duas/dua-after-adhan
-- /duas/dua-after-wudu
-- /duas/dua-before-eating
-- /duas/dua-e-qunoot
-- /duas/dua-for-anger
-- /duas/dua-for-anxiety
-- /duas/dua-for-children
-- /duas/dua-for-debt
-- /duas/dua-for-entering-masjid
-- /duas/dua-for-entering-toilet
-- /duas/dua-for-forgiveness
-- /duas/dua-for-guidance
-- /duas/dua-for-hardship
-- /duas/dua-for-healing
-- /duas/dua-for-knowledge
-- /duas/dua-for-leaving-home
-- /duas/dua-for-marriage
-- /duas/dua-for-new-clothes
-- /duas/dua-for-parents
-- /duas/dua-for-patience
-- /duas/dua-for-protection
-- /duas/dua-for-rain
-- /duas/dua-for-rizq
-- /duas/dua-for-sneezing
-- /duas/dua-for-the-deceased
-- /duas/dua-for-travelling
-- /duas/dua-of-yunus
-- /duas/dua-when-waking-up
-- /duas/durood-ibrahimi
-- /duas/rabbana-afrigh-alayna-sabran
-- /duas/rabbana-hablana
-- /duas/rabbana-la-tuakhidhna
-- /duas/rabbana-la-tuzigh-qulubana
-- /duas/rabbana-taqabbal-minna
-- /duas/rabbana-zalamna-anfusana
-- /duas/rabbi-ighfir-li-wa-liwalidayya
-- /duas/rabbi-inni-lima-anzalta
-- /duas/rabbi-irhamhuma
-- /duas/rabbi-ishrah-li-sadri
-- /duas/rabbi-zidni-ilma
-- /ramadan
-- /ramadan-duas
-- /99-names-of-allah
-- /azan-alarm
-- /azkar
-- /azkar/after-salah
-- /azkar/hajj-and-umrah
-- /azkar/home-and-family
-- /azkar/on-the-journey
-- /azkar/refuge-and-safety
-- /azkar/returning-to-him
-- /azkar/rizq-and-barakah
-- /azkar/seeking-knowledge
-- /azkar/shifa-and-healing
-- /azkar/the-sacred-journey
-- /azkar/wind-and-rain
-- /blog
-- /blog/ayatul-kursi
-- /blog/best-islamic-app
-- /blog/best-islamic-app-in-urdu
-- /blog/best-prayer-times-app
-- /blog/best-quran-app
-- /blog/best-quran-memorization-app
-- /blog/best-ramadan-app
-- /blog/duas-before-sleeping
-- /blog/how-to-calculate-zakat
-- /blog/how-to-perform-wudu
-- /blog/how-to-pray-salah
-- /blog/how-to-wake-up-for-fajr
-- /blog/islam360-alternative
-- /blog/islamic-app-without-ads
-- /blog/muslim-pro-alternative
-- /blog/new-year-dua
-- /blog/new-year-goals-for-muslims-2027
-- /blog/ramadan-fasting-rules
-- /duas
-- /hadith
-- /hajj-umrah
-- /islamic-date-today
-- /laylatul-qadr
-- /namaz
-- /prayer-times
-- /quran
-- /tasbih
+(Empty: all 84 paths were accepted by Bing with status 200 on 2026-12-28, evening. Add new or rate-limited paths here.)
 
 ## Backlog (pick from the top; add new ideas at the bottom)
 - [ ] (after-salah done 2026-12-28) Urdu meanings for every dhikr on through-the-day, on-the-journey,
@@ -203,3 +120,5 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
   odd-nights .ics + WhatsApp share; HowTo schema on wudu and salah guides; broken ﷺ symbol
   fixed in 3 guides; links to new pages from homepage, /duas, site map, /ur/, /hi/, 8 azkar/dua
   pages, /islamic-date-today, /ramadan and the zakat guide.
+- 2026-12-28 (evening): 11 dua references corrected on the azkar pages; new guide
+  /blog/best-islamic-apps-2027 linked from 4 app guides; 88 pages sent to Bing, all accepted.
