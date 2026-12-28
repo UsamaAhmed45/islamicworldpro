@@ -46,6 +46,11 @@ Usama has both Google Search Console and Bing Webmaster Tools set up for the sit
    repo); (e) Needs updating next; (f) To grow: one free thing Usama can do today.
 Export history: 25 Dec 04:00 - 26 Dec 03:00: 35 clicks, 3,687 impressions.
 26 Dec 06:00 - 27 Dec 05:00: 31 clicks, 3,880 impressions (mobile position 8.1, desktop 29.7).
+28 days, 29 Nov - 26 Dec (read in Search Console): 372 clicks, 35,744 impressions, mobile position 9.1,
+desktop 32.4. By section (impressions/clicks): prayer-times 9,607/5, duas 6,688/21, blog 5,864/79, azkar 4,933/72,
+home 1,345/87. /prayer-times/lahore 2,023/0 at 27.3; karachi 696/0 at 23.1.
+One page per search: /azkar = "daily azkar"; /azkar/morning-azkar = "morning azkar after fajr"; /azkar/evening-azkar =
+"evening azkar". Keep it that way (Google was showing /azkar for "morning azkar": 533 impressions at 9.9 against 7.8).
 
 Priorities from the Search Console export of 27 Dec 2026 (page: impressions in 24 h, position):
 hasbunallah-wa-nimal-wakeel 449, 9.0 · azkar 297, 8.4 · blog/new-year-in-islam 193, 6.3 ·
@@ -126,3 +131,7 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
   pages, /islamic-date-today, /ramadan and the zakat guide.
 - 2026-12-28 (evening): 11 dua references corrected on the azkar pages; new guide
   /blog/best-islamic-apps-2027 linked from 4 app guides; 88 pages sent to Bing, all accepted.
+- 2026-12-28 (night): /azkar, morning and evening azkar titles/h1 separated by search; Urdu tarjuma in the first box of
+  12 dua pages; h1 of Hasbunallah and Rabbana Atina and title of Sabr Ki Dua match real searches; dua links on /quran and
+  4 surah pages; New Year 2027 box (iwp:newyear-2027) on homepage, /duas, /islamic-date-today (remove after 7 Jan 2027);
+  "Lord" removed from daily-posts.json and 99 names; night-theme fix for dua cards on 14 pages.

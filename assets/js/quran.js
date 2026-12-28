@@ -20,7 +20,7 @@ const STATIC_FATIHA = {
   ],
   "en": [
     { "number": 1, "numberInSurah": 1, "text": "In the name of Allah, the Most Gracious, the Most Merciful." },
-    { "number": 2, "numberInSurah": 2, "text": "All praise is for Allah, Lord of all the worlds." },
+    { "number": 2, "numberInSurah": 2, "text": "All praise is for Allah, Rabb of all the worlds." },
     { "number": 3, "numberInSurah": 3, "text": "The Most Gracious, the Most Merciful." },
     { "number": 4, "numberInSurah": 4, "text": "Master of the Day of Judgment." },
     { "number": 5, "numberInSurah": 5, "text": "You alone we worship, and You alone we ask for help." },
