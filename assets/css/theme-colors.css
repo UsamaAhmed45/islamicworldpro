@@ -68,3 +68,6 @@ html[data-theme="night"] body:not(#x) .az-guide details{background:#0f2219 !impo
 html[data-theme="night"] body:not(#x) .az-guide summary,html[data-theme="night"] body:not(#x) .city-facts th{color:#f3ead2 !important}
 html[data-theme="night"] body:not(#x) .city-facts details{background:#0f2219 !important;border-color:rgba(201,150,46,.35) !important}
 html[data-theme="night"] body:not(#x) .city-facts summary{color:#f3ead2 !important}
+html[data-theme="night"] body:not(#x) .pty details{background:#0f2219 !important;border-color:rgba(201,150,46,.35) !important}
+html[data-theme="night"] body:not(#x) .pty summary,html[data-theme="night"] body:not(#x) .pty th{color:#f3ead2 !important}
+html[data-theme="night"] body:not(#x) .pty th,html[data-theme="night"] body:not(#x) .pty td{border-bottom-color:rgba(255,255,255,.1) !important}
