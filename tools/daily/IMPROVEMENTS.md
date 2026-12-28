@@ -67,7 +67,8 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
 - [ ] FIRST (28-day data: 9,607 impressions, 5 clicks): /prayer-times/lahore (2,023 at 27.3), karachi, dhaka, islamabad,
       multan, riyadh, mecca, jeddah: today's five times readable at once at the top, Urdu names and an Urdu answer line,
       real searches in h2/FAQ ("fajr time", "isha namaz time", "maghrib time"), links from /prayer-times and nearby cities
-- Do not change titles of /azkar, morning/evening azkar, Hasbunallah, Rabbana Atina, Sabr Ki Dua or Namaz e Janaza before 18 Jan 2027:
+- Do not change titles of /azkar, morning/evening azkar, Hasbunallah, Rabbana Atina, Sabr Ki Dua Namaz e Janaza, or the guides
+  new-year-in-islam, new-year-dua and ramadan-2027-start-date before 18 Jan 2027:
   they were changed or settled on 28 Dec 2026 and need time to show a result
 - [ ] (after-salah done 2026-12-28) Urdu meanings for every dhikr on through-the-day, on-the-journey,
       refuge-and-safety, home-and-family and the other azkar sub-pages that lack them
@@ -143,3 +144,5 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
   "Lord" removed from daily-posts.json and 99 names; night-theme fix for dua cards on 14 pages.
 - 2026-12-28 (late night): /azkar/janaza-prayer: title/h1 for "namaz e janaza ka tarika, niyat", quick table with jump links,
   Urdu summary, common Urdu niyat (marked as not from a hadith); night-theme text fixed there, on 6 guides and 109 city pages.
+- 2026-12-28 (late night): titles of 3 guides matched to real searches (new year haram, dua for new year, roza 2027), Urdu
+  summary in their first box, own share images in assets/img/og/ for the two New Year guides.
