@@ -34,6 +34,10 @@ Usama has both Google Search Console and Bing Webmaster Tools set up for the sit
    at the first rate limit and say how many were accepted.
    Then use what is left of the limit on the "IndexNow queue" below, from the top, and
    delete each path from the queue once it returns 200 or 202.
+   If api.indexnow.org refuses or is rate limited, send the same request to
+   https://www.bing.com/indexnow?url=<full URL>&key=<key> (it accepted 88 pages in a row on
+   28 Dec 2026). An answer without an error, even an empty or binary one, means accepted.
+   Anything still not accepted goes into the queue below. Usama asked for this every day.
 4. The daily report is short, in simple English, in this order: (a) Clicks: clicks,
    impressions and average position from the newest export, with its date, against the one
    before; if there is no new export say so and never guess numbers; (b) Website: what was

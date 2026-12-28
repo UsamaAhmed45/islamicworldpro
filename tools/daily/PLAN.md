@@ -47,6 +47,11 @@ Publish: `python3 tools/daily/publish.py tools/daily/articles/NN-slug.json`, the
 
 Note: never use the word "Lord" in translations or duas — use "Allah" (or "Rabb" where a noun is needed).
 
+
+Bing, every day (Usama's request): send both new articles, /blog and / through IndexNow. If
+api.indexnow.org refuses, use https://www.bing.com/indexnow?url=<full URL>&key=<key>, and put
+whatever is still not accepted into the "IndexNow queue" in IMPROVEMENTS.md.
+
 ## Ramadan series — one extra article every day until Ramadan
 
 Every daily run also publishes ONE article from this list (first row without ✅), on top of
