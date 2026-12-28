@@ -14,7 +14,7 @@
     '.rc-grid div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 4px}' +
     '.rc-grid b{display:block;font-size:1.7rem;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}' +
     '.rc-grid span{font-size:.75rem;opacity:.85}' +
-    '.rc-note{margin:8px 0 0;font-size:.82rem;opacity:.8}' +
+    '.rc-note{margin:8px 0 0;font-size:.82rem;opacity:.8}.rc-box .rc-note{color:#f6f3ec!important}' +
     '.rc-act{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}' +
     '.rc-act a,.rc-act button{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;text-decoration:none}' +
     '.rc-act a:hover,.rc-act button:hover{background:rgba(255,255,255,.2)}' +
