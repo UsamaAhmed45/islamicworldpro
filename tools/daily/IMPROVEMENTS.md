@@ -63,6 +63,15 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
 ## IndexNow queue (paths not yet accepted; 10-20 a day)
 (Empty: all 84 paths were accepted by Bing with status 200 on 2026-12-28, evening. Add new or rate-limited paths here.)
 - / (2026-12-29: answer came from a stored copy of 27 Dec, so resend)
+- /duas/nazar-ki-dua (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /duas/dua-for-good-character (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /prayer-times/lahore (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /prayer-times/karachi (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /prayer-times (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /azkar/morning-azkar (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /azkar/evening-azkar (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /tasbih (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /zakat-calculator (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
 
 ## Backlog (pick from the top; add new ideas at the bottom)
 - [x] (done 2026-12-29 on all 109 city pages: "namaz time today" box, Urdu/Arabic names + answer line, Maghrib/Isha FAQs,
