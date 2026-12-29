@@ -115,7 +115,7 @@
     var d = all[state.i], target = +d.dataset.count || 1, n = state.c[d.dataset.key] || 0;
     var pick = function (s) { var el = d.querySelector(s); return el ? el.outerHTML : ''; };
     deckCard.innerHTML = '<div class="deck-top"><span>' + IWP.esc(d.querySelector('h3').textContent) + '</span><span>' + IWP.esc(TITLE) + '</span></div>' +
-      pick('.d-ar') + pick('.d-lit') + pick('.d-en') + pick('.d-ur') +
+      pick('.d-ar') + pick('.d-lit') + pick('.d-en') + pick('.d-ur') + pick('.d-ro') +
       '<div class="ring' + (n >= target ? ' done' : '') + '" style="--p:' + Math.min(100, n / target * 100) + '"><div><b>' + n + '</b><small>of ' + target + '</small></div></div>' +
       '<p class="deck-hint">' + (n >= target ? 'Complete — tap for the next dhikr' : 'Tap anywhere on the card to count') + '</p>';
     document.getElementById('deckProg').textContent = (state.i + 1) + ' / ' + all.length;

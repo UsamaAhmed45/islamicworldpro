@@ -47,13 +47,24 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ============ Accordion (FAQ) ============
-  document.querySelectorAll('.accordion-item').forEach(item => {
+  // Screen readers: each question says whether its answer is shown (aria-expanded) and which answer it opens.
+  const accSync = acc => acc.querySelectorAll('.accordion-item').forEach(i => {
+    const b = i.querySelector('.accordion-q');
+    if (b) b.setAttribute('aria-expanded', i.classList.contains('open') ? 'true' : 'false');
+  });
+  document.querySelectorAll('.accordion-item').forEach((item, n) => {
     const q = item.querySelector('.accordion-q');
     if (!q) return;
+    const a = item.querySelector('.accordion-a');
+    if (q.tagName === 'BUTTON' && !q.hasAttribute('type')) q.setAttribute('type', 'button');
+    if (a) { if (!a.id) a.id = 'faq-a-' + n; q.setAttribute('aria-controls', a.id); a.setAttribute('role', 'region'); }
+    q.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
     q.addEventListener('click', () => {
       const isOpen = item.classList.contains('open');
-      item.closest('.accordion').querySelectorAll('.accordion-item').forEach(i => i.classList.remove('open'));
+      const acc = item.closest('.accordion');
+      acc.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('open'));
       if (!isOpen) item.classList.add('open');
+      accSync(acc);
     });
   });
 
