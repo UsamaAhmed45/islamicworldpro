@@ -28,7 +28,7 @@ Rules
 | 6 | 06-surah-al-mulk.json | surah-al-mulk | surah mulk benefits |
 | 7 | 07-jummah-sunnahs.json | jummah-sunnahs | sunnahs of jummah / friday |
 | 8 | 08-how-to-make-up-missed-prayers.json | how-to-make-up-missed-prayers | qada namaz / missed prayers |
-| 9 | 09-taraweeh-prayer.json | taraweeh-prayer | how to pray taraweeh, rakats |
+| 9 ✅ 29 Dec | 09-taraweeh-prayer.json | taraweeh-prayer | how to pray taraweeh, rakats |
 | 10 | 10-tajweed-rules-for-beginners.json | tajweed-rules-for-beginners | tajweed rules for beginners |
 | 11 | 11-how-to-memorize-quran.json | how-to-memorize-quran | how to memorize quran fast |
 | 12 | 12-salat-al-istikhara.json | salat-al-istikhara | istikhara dua and prayer |
@@ -68,7 +68,7 @@ Ramadan 1448 is expected to begin 8 February 2027 (Umm al-Qura), subject to moon
 | R3 ✅ 26 Dec | r03-ramadan-2027-start-date.json | ramadan-2027-start-date | when does Ramadan 2027 start, Ramadan 2027 date, first roza 2027 |
 | R4 ✅ 27 Dec | r04-ramadan-calendar-2027.json | ramadan-calendar-2027 | Ramadan calendar 2027, Ramadan timetable 2027, Sehri Iftar calendar |
 | R5 ✅ 28 Dec | r05-ramadan-timings-doha-2027.json | ramadan-timings-doha-2027 | Ramadan timings 2027 Doha Qatar, Sehri Iftar time Doha |
-| R6 | r06-ramadan-timings-dubai-2027.json | ramadan-timings-dubai-2027 | Ramadan timings 2027 Dubai UAE, Iftar time Dubai |
+| R6 ✅ 29 Dec | r06-ramadan-timings-dubai-2027.json | ramadan-timings-dubai-2027 | Ramadan timings 2027 Dubai UAE, Iftar time Dubai |
 | R7 | r07-ramadan-timings-pakistan-2027.json | ramadan-timings-pakistan-2027 | Ramzan timing 2027 Karachi Lahore Islamabad, Sehri o Iftar timing Pakistan |
 | R8 | r08-ramadan-timings-saudi-2027.json | ramadan-timings-saudi-2027 | Ramadan timings 2027 Riyadh Jeddah Makkah, Imsakiyah 2027 |
 | R9 | r09-ramadan-timings-uk-2027.json | ramadan-timings-uk-2027 | Ramadan timetable 2027 London Birmingham, UK Sehri Iftar times |
