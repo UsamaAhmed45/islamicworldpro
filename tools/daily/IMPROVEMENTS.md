@@ -65,14 +65,14 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
 - / (2026-12-29: answer came from a stored copy of 27 Dec, so resend)
 
 ## Backlog (pick from the top; add new ideas at the bottom)
-- [ ] FIRST (28-day data: 9,607 impressions, 5 clicks): /prayer-times/lahore (2,023 at 27.3), karachi, dhaka, islamabad,
-      multan, riyadh, mecca, jeddah: today's five times readable at once at the top, Urdu names and an Urdu answer line,
-      real searches in h2/FAQ ("fajr time", "isha namaz time", "maghrib time"), links from /prayer-times and nearby cities
+- [x] (done 2026-12-29 on all 109 city pages: "namaz time today" box, Urdu/Arabic names + answer line, Maghrib/Isha FAQs,
+      homepage + /ur/ + /hi/ + /namaz city links.) NEXT: re-run `python3 tools/pt_today.py` every run so the pre-filled date
+      stays fresh for crawlers; watch Lahore/Karachi position in Search Console after 10 Jan 2027
 - Do not change titles of /azkar, morning/evening azkar, Hasbunallah, Rabbana Atina, Sabr Ki Dua Namaz e Janaza, or the guides
   new-year-in-islam, new-year-dua and ramadan-2027-start-date before 18 Jan 2027:
   they were changed or settled on 28 Dec 2026 and need time to show a result
-- [ ] (after-salah done 2026-12-28) Urdu meanings for every dhikr on through-the-day, on-the-journey,
-      refuge-and-safety, home-and-family and the other azkar sub-pages that lack them
+- [x] Urdu meanings: every dhikr on every azkar sub-page already has one (checked 2026-12-29). Roman Urdu added to
+      morning + evening azkar 2026-12-29; still to do: Roman Urdu on after-salah, through-the-day (40), refuge-and-safety
 - [ ] (Ramadan + Jumu'ah FAQs added to all 109 on 2026-12-27; still to do: longer unique city
       text) Prayer-times city pages that rank badly on desktop (medina 47, karachi 26,
       islamabad 21, cairo 22, istanbul 21, dhaka 18): unique, accurate city content
@@ -82,8 +82,9 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
       home is covered by dua-for-leaving-home; mirror dua is weakly graded): dua for distress
       "la ilaha illallahul azimul halim" (Bukhari 6346), dua for good character, dua after
       eating (Abu Dawud 4023) — check existing pages first
-- [ ] Accessibility: buttons with aria-labels, colour contrast on chips and links
-- [ ] (Roman Urdu/Hindi done 2026-12-28) a "Ramadan duas" printable PDF-style section on /ramadan-duas
+- [ ] Accessibility (FAQ accordions got aria-expanded/aria-controls site-wide on 2026-12-29): colour contrast on chips and links,
+      type="button" on nav toggle
+- [x] Printable /ramadan-duas (print button + print CSS) done 2026-12-29
 - [ ] Ayatul Kursi / Four Quls / Surah Mulk audio-and-meaning landing pages: check /quran
       and /blog first; add Roman Urdu + Hindi meaning blocks where pages exist
 - [ ] Eid al-Fitr 2027 page (expected ~9 March): Eid prayer method, takbirat, Sunnahs,
@@ -94,19 +95,26 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
       value in batches — chapter (bab) title, links to related hadith in the same chapter,
       and re-run python3 tools/hadith_related.py whenever a new page cites a Bukhari hadith
 
-- [ ] Zakat calculator: Urdu/Roman Urdu version of the labels (toggle) and link it from
-      /ur/ and /hi/ text; add "zakat on gold in tola" quick converter (1 tola = 11.664 g)
+- [ ] Zakat calculator: Urdu/Roman Urdu version of the labels (toggle) and link it from /ur/ and /hi/ text
+      (tola converter done 2026-12-29)
 - [ ] Ramadan countdown on 10 more city pages (Islamabad, Mumbai, Delhi, Hyderabad, Abu Dhabi,
       Jeddah, Makkah, Kuala Lumpur, Birmingham, Toronto) — reuse data-ramadan-countdown
-- [ ] /tasbih: preset buttons for Sayyidul Istighfar, Astaghfirullah 100 and the after-salah
-      33/33/34 set, each linking to its dua page (high-intent "tasbih counter online" search)
+- [x] /tasbih presets with sources (Astaghfirullah wa atubu ilayh, SubhanAllahi wa bihamdihi, La ilaha illallahu wahdahu 100) 2026-12-29
 - [ ] Printable "Ramadan 2027 Sehri/Iftar card" per big city (A5 print CSS, no PDF claim),
       linked from the 29-day table — people print and share these in WhatsApp groups
 - [ ] Sahih Bukhari pages for hadith cited on new dua pages (6306, 1909, 5016, 2276, 5678,
       5641, 4563): check "This hadith is explained in" picks up the new dua pages via
       tools/hadith_related.py (add a dua-page source to the script if it only reads blog/)
-- [ ] Homepage: a small "Today" strip (Hijri date + next crescent evening + countdown) that
-      links to /islamic-date-today and /duas/dua-for-seeing-new-moon
+- [x] Homepage "Today": the daily section already links /islamic-date-today and has the Ramadan countdown (checked 2026-12-29)
+
+- [ ] Roman Urdu meaning lines on after-salah (13) and through-the-day (40) azkar, same d-ro pattern as morning/evening
+- [ ] More Urdu-search dua pages with no page yet: "safar ki dua" exists as dua-for-travelling (check title has "safar ki dua"),
+      "ghar mein dakhil hone ki dua", "sone ki dua" (blog exists: link it from /duas instead of a new page), "jumma ki dua" (check PLAN row 7)
+- [ ] City pages: own og:image per country (Pakistan, India, Saudi, UAE, UK) instead of video-poster.webp, for nicer WhatsApp previews
+- [ ] /prayer-times/<city>: "Sehri time today" line in the today box during Ramadan (8 Feb - 9 Mar 2027) using the 29-day table
+- [ ] Nazar ki dua: Hindi FAQ and a link from /azkar/refuge-and-safety and /blog/ayatul-kursi; watch which of nazar-ki-dua and
+      dua-for-protection Google shows for "evil eye dua"
+- [ ] Qada namaz tracker tool (/namaz#qada) saved on device — wait for PLAN row 8 article, then link both ways
 
 ## Done log
 - 2026-12-26: 41 dua/azkar titles and descriptions rewritten; cut-off descriptions fixed.
@@ -147,3 +155,9 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
   Urdu summary, common Urdu niyat (marked as not from a hadith); night-theme text fixed there, on 6 guides and 109 city pages.
 - 2026-12-28 (late night): titles of 3 guides matched to real searches (new year haram, dua for new year, roza 2027), Urdu
   summary in their first box, own share images in assets/img/og/ for the two New Year guides.
+- 2026-12-29: "namaz time today" box (crawlable times, Urdu/Arabic/Bengali/Turkish/Malay/Persian names, Urdu or Arabic answer line,
+  WhatsApp share + copy) and 2-3 FAQs (Maghrib, Isha, Roman Urdu/Arabic) on 109 city pages via tools/pt_today.py; WebPage dateModified;
+  /prayer-times title shortened + 2 FAQs; new /duas/nazar-ki-dua and /duas/dua-for-good-character (linked from /duas, site map,
+  homepage, /ur/, /hi/, 6 dua pages, llms.txt); Roman Urdu on 37 morning/evening azkar (+ flashcards); tasbih 100-a-day presets;
+  zakat tola converter; printable /ramadan-duas; Urdu + Roman Urdu summary and 9 more city links on /namaz; homepage + /ur/ + /hi/
+  city links; rizq and healing titles for Urdu searches; FAQ accordions accessible site-wide; hadith_related re-run (137 cited).
