@@ -62,6 +62,10 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
 
 ## IndexNow queue (paths not yet accepted; 10-20 a day)
 (Empty: all 84 paths were accepted by Bing with status 200 on 2026-12-28, evening. Add new or rate-limited paths here.)
+- /blog/ramadan-timings-dubai-2027 (2026-12-29: fetch tool blocked, not sent)
+- /blog/taraweeh-prayer (2026-12-29: fetch tool blocked, not sent)
+- /blog (2026-12-29)
+- / (2026-12-29)
 
 ## Backlog (pick from the top; add new ideas at the bottom)
 - [ ] FIRST (28-day data: 9,607 impressions, 5 clicks): /prayer-times/lahore (2,023 at 27.3), karachi, dhaka, islamabad,
