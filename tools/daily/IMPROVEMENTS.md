@@ -72,6 +72,9 @@ azkar/janaza-prayer 51, 11.4 · dua-for-healing 39, 15.1 · namaz 38, 14.2
 - /azkar/evening-azkar (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
 - /tasbih (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
 - /zakat-calculator (2026-12-29 improvements run: fetch blocked by a permission check, not sent)
+- /blog/ramadan-timings-pakistan-2027 (2026-12-30 daily articles run: fetch blocked by a permission check, not sent)
+- /blog/zakat-al-fitr (2026-12-30 daily articles run: fetch blocked by a permission check, not sent)
+- /blog (2026-12-30 daily articles run: fetch blocked by a permission check, not sent)
 
 ## Backlog (pick from the top; add new ideas at the bottom)
 - [x] (done 2026-12-29 on all 109 city pages: "namaz time today" box, Urdu/Arabic names + answer line, Maghrib/Isha FAQs,
