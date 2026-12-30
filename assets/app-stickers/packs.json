@@ -1,0 +1,363 @@
+{
+ "android_play_store_link": "https://play.google.com/store/apps/details?id=com.aurevia.islamicworld",
+ "ios_app_store_link": "",
+ "sticker_packs": [
+  {
+   "identifier": "iwp_ramadan",
+   "dir": "ramadan",
+   "name": "Ramadan",
+   "publisher": "UsamaBuilds",
+   "tray_image_file": "tray.png",
+   "image_data_version": "1",
+   "publisher_website": "https://islamicworldpro.com",
+   "privacy_policy_website": "https://islamicworldpro.com/privacy",
+   "titles": {
+    "ur": "رمضان",
+    "ar": "رمضان",
+    "hi": "रमज़ान",
+    "bn": "রমজান",
+    "id": "Ramadan",
+    "ms": "Ramadan",
+    "tr": "Ramazan",
+    "fr": "Ramadan"
+   },
+   "stickers": [
+    {
+     "image_file": "01_ramadan.webp",
+     "emojis": [
+      "🌙"
+     ],
+     "accessibility_text": "Ramadan Mubarak in gold Urdu on a purple dome"
+    },
+    {
+     "image_file": "02_chand.webp",
+     "emojis": [
+      "🌙"
+     ],
+     "accessibility_text": "Smiling boy, the new moon is seen"
+    },
+    {
+     "image_file": "03_kareem.webp",
+     "emojis": [
+      "🌙"
+     ],
+     "accessibility_text": "Ramadan Kareem in gold Arabic on a green star"
+    },
+    {
+     "image_file": "04_sehri.webp",
+     "emojis": [
+      "⏰"
+     ],
+     "accessibility_text": "Boy says it is time for sehri"
+    },
+    {
+     "image_file": "05_sabr.webp",
+     "emojis": [
+      "🤲"
+     ],
+     "accessibility_text": "Fasting teaches patience, in gold Urdu"
+    },
+    {
+     "image_file": "06_iftar.webp",
+     "emojis": [
+      "😋"
+     ],
+     "accessibility_text": "Happy boy wishes a blessed iftar"
+    },
+    {
+     "image_file": "07_quran.webp",
+     "emojis": [
+      "📖"
+     ],
+     "accessibility_text": "Ramadan is the month of the Quran, in gold Urdu"
+    },
+    {
+     "image_file": "08_roza.webp",
+     "emojis": [
+      "😊"
+     ],
+     "accessibility_text": "Boy says I am fasting"
+    },
+    {
+     "image_file": "09_laylah.webp",
+     "emojis": [
+      "✨"
+     ],
+     "accessibility_text": "Laylat al-Qadr in gold Arabic on a blue dome"
+    },
+    {
+     "image_file": "10_taraweeh.webp",
+     "emojis": [
+      "🕌"
+     ],
+     "accessibility_text": "Boy says let us go to taraweeh"
+    },
+    {
+     "image_file": "11_dua.webp",
+     "emojis": [
+      "🤲"
+     ],
+     "accessibility_text": "Remember dua at iftar, in gold Urdu"
+    },
+    {
+     "image_file": "12_eid.webp",
+     "emojis": [
+      "🎉"
+     ],
+     "accessibility_text": "Boy waves and says Eid Mubarak"
+    }
+   ]
+  },
+  {
+   "identifier": "iwp_bacha",
+   "dir": "bacha",
+   "name": "Islamic Boy",
+   "publisher": "UsamaBuilds",
+   "tray_image_file": "tray.png",
+   "image_data_version": "1",
+   "publisher_website": "https://islamicworldpro.com",
+   "privacy_policy_website": "https://islamicworldpro.com/privacy",
+   "stickers": [
+    {
+     "image_file": "01_salam.webp",
+     "emojis": [
+      "👋"
+     ],
+     "accessibility_text": "A boy in a white cap waves hello, with text that reads \"السلام علیکم\" in Urdu.",
+     "sound_file": "01_salam.opus"
+    },
+    {
+     "image_file": "02_walaikum.webp",
+     "emojis": [
+      "👋"
+     ],
+     "accessibility_text": "Smiling boy answers the greeting, with text that reads \"وعلیکم السلام\" in Urdu."
+    },
+    {
+     "image_file": "03_mashaallah.webp",
+     "emojis": [
+      "😍"
+     ],
+     "accessibility_text": "Delighted boy, with text that reads \"ماشاء اللہ\" in Urdu."
+    },
+    {
+     "image_file": "04_alhamdulillah.webp",
+     "emojis": [
+      "🤲"
+     ],
+     "accessibility_text": "Content smiling boy, with text that reads \"الحمد للہ\" in Urdu."
+    },
+    {
+     "image_file": "05_subhanallah.webp",
+     "emojis": [
+      "😮"
+     ],
+     "accessibility_text": "Amazed boy, with text that reads \"سبحان اللہ\" in Urdu."
+    },
+    {
+     "image_file": "06_jazakallah.webp",
+     "emojis": [
+      "🙏"
+     ],
+     "accessibility_text": "Grinning boy says thanks, with text that reads \"جزاک اللہ خیراً\" in Urdu."
+    },
+    {
+     "image_file": "07_koimasla.webp",
+     "emojis": [
+      "👍"
+     ],
+     "accessibility_text": "Cheerful boy, with text that reads \"کوئی مسئلہ نہیں\" in Urdu.",
+     "sound_file": "07_koimasla.opus"
+    },
+    {
+     "image_file": "08_bhoolgaya.webp",
+     "emojis": [
+      "😟"
+     ],
+     "accessibility_text": "Worried boy, with text that reads \"اوہو! بھول گیا\" in Urdu.",
+     "sound_file": "08_bhoolgaya.opus"
+    },
+    {
+     "image_file": "09_namaz.webp",
+     "emojis": [
+      "🕌"
+     ],
+     "accessibility_text": "Boy reminds of the prayer, with text that reads \"نماز کا وقت ہو گیا\" in Urdu."
+    },
+    {
+     "image_file": "10_sabaq.webp",
+     "emojis": [
+      "📖"
+     ],
+     "accessibility_text": "Happy boy finished his lesson, with text that reads \"سبق یاد ہو گیا\" in Urdu."
+    },
+    {
+     "image_file": "11_dua.webp",
+     "emojis": [
+      "🤲"
+     ],
+     "accessibility_text": "Gentle boy asks for prayers, with text that reads \"دعاؤں میں یاد رکھنا\" in Urdu."
+    },
+    {
+     "image_file": "12_dekho.webp",
+     "emojis": [
+      "😲"
+     ],
+     "accessibility_text": "Startled boy, with text that reads \"ارے! یہ کیا؟\" in Urdu.",
+     "sound_file": "12_dekho.opus"
+    }
+   ],
+   "titles": {
+    "ur": "ننھا مسلم",
+    "ar": "الطفل المسلم",
+    "hi": "नन्हा मुस्लिम",
+    "bn": "ছোট্ট মুসলিম",
+    "id": "Anak Muslim",
+    "ms": "Anak Muslim",
+    "tr": "Müslüman Çocuk",
+    "fr": "Petit musulman"
+   }
+  },
+  {
+   "identifier": "iwp_lafz",
+   "dir": "lafz",
+   "name": "Islamic Words",
+   "publisher": "UsamaBuilds",
+   "tray_image_file": "tray.png",
+   "image_data_version": "1",
+   "publisher_website": "https://islamicworldpro.com",
+   "privacy_policy_website": "https://islamicworldpro.com/privacy",
+   "stickers": [
+    {
+     "image_file": "01_salam.webp",
+     "emojis": [
+      "👋"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: salam."
+    },
+    {
+     "image_file": "02_walaikum.webp",
+     "emojis": [
+      "👋"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: walaikum."
+    },
+    {
+     "image_file": "03_bismillah.webp",
+     "emojis": [
+      "📿"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: bismillah."
+    },
+    {
+     "image_file": "04_alhamdulillah.webp",
+     "emojis": [
+      "🤲"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: alhamdulillah."
+    },
+    {
+     "image_file": "05_subhanallah.webp",
+     "emojis": [
+      "😮"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: subhanallah."
+    },
+    {
+     "image_file": "06_allahuakbar.webp",
+     "emojis": [
+      "☝️"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: allahuakbar."
+    },
+    {
+     "image_file": "07_mashaallah.webp",
+     "emojis": [
+      "😍"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: mashaallah."
+    },
+    {
+     "image_file": "08_inshaallah.webp",
+     "emojis": [
+      "🤲"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: inshaallah."
+    },
+    {
+     "image_file": "09_jazakallah.webp",
+     "emojis": [
+      "🙏"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: jazakallah."
+    },
+    {
+     "image_file": "10_barakallah.webp",
+     "emojis": [
+      "🙏"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: barakallah."
+    },
+    {
+     "image_file": "11_astaghfirullah.webp",
+     "emojis": [
+      "📿"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: astaghfirullah."
+    },
+    {
+     "image_file": "12_ameen.webp",
+     "emojis": [
+      "🤲"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: ameen."
+    },
+    {
+     "image_file": "13_inna_lillah.webp",
+     "emojis": [
+      "😢"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: inna lillah."
+    },
+    {
+     "image_file": "14_jumma.webp",
+     "emojis": [
+      "🕌"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: jumma."
+    },
+    {
+     "image_file": "15_ramadan.webp",
+     "emojis": [
+      "🌙"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: ramadan."
+    },
+    {
+     "image_file": "16_eid.webp",
+     "emojis": [
+      "🌙"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: eid."
+    },
+    {
+     "image_file": "17_allahhafiz.webp",
+     "emojis": [
+      "👋"
+     ],
+     "accessibility_text": "Golden calligraphy on an ornamented plate: allahhafiz."
+    }
+   ],
+   "titles": {
+    "ur": "پیارے الفاظ",
+    "ar": "كلمات طيبة",
+    "hi": "प्यारे अल्फ़ाज़",
+    "bn": "সুন্দর কথা",
+    "id": "Kata-kata Islami",
+    "ms": "Kata-kata Islamik",
+    "tr": "İslami Sözler",
+    "fr": "Mots islamiques"
+   }
+  }
+ ]
+}

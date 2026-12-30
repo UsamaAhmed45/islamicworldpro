@@ -90,6 +90,19 @@
       ]
     },
     {
+      "source": "/assets/app-stickers/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/assets/app-posts/(.*)\\.jpg",
       "headers": [
         {
