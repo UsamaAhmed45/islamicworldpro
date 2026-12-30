@@ -111,3 +111,11 @@ Dates below come from the Umm al-Qura calendar and may differ by a day with moon
 | N3 ✅ 26 Dec | n03-new-year-goals-for-muslims-2027.json | new-year-goals-for-muslims-2027 | new year resolutions for Muslims 2027, Islamic goals for the year |
 | N4 ✅ 27 Dec | n04-islamic-calendar-2027.json | islamic-calendar-2027 | Islamic calendar 2027, Hijri dates 2027: Rajab, Shaban, Ramadan (from ~8 Feb), Eid al-Fitr (~9–10 Mar), Arafah and Eid al-Adha (~16–17 May), Islamic new year 1449 (~6 Jun), Ashura (~15 Jun) |
 | N5 ✅ 28 Dec | n05-islamic-new-year-1449.json | islamic-new-year-1449 | Islamic new year 2027, 1 Muharram 1449 date, Hijri new year, Ashura fasting (publish in this slot only if N1–N4 are done; otherwise keep it for late May 2027) |
+
+## Extra articles (asked for by the owner)
+
+| # | File | Slug | Target keywords |
+|--:|------|------|-----------------|
+| X1 ✅ 30 Dec | x01-islamic-stickers.py → .json | islamic-stickers-for-whatsapp | Islamic stickers, Ramadan stickers, Ramzan stickers, Jumma Mubarak sticker, Eid Mubarak stickers, Urdu Islamic stickers |
+
+When the app release with the Stickers screen is live, change "not in the current version yet" in x01 (.py) and publish it again. Link to this page from R22 (Ramadan Mubarak wishes).

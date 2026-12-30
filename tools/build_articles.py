@@ -55,6 +55,11 @@ def page(a):
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in a['faq']]},
     ]
+    if a.get('image'):  # own share picture and extra schema for picture-led articles
+        img = BASE + a['image']; ld[0]['image'] = img
+        h = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*(">)', lambda m: m.group(1) + img + m.group(2), h)
+        h = re.sub(r'<meta property="og:image:(?:width|height|alt|type)"[^>]*>\s*', '', h)
+    ld += a.get('ld', [])
     h = h.replace('</head>', ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld) + '</head>')
 
     related = [x for x in ARTICLES if x['slug'] != a['slug']][:3]
