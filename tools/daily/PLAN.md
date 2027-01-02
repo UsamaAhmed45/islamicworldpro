@@ -36,8 +36,8 @@ Rules
 | 14 | 14-umrah-step-by-step.json | umrah-step-by-step | how to perform umrah |
 | 15 | 15-laylatul-qadr.json | laylatul-qadr | laylatul qadr dua and signs |
 | 16 ✅ 30 Dec | 16-zakat-al-fitr.json | zakat-al-fitr | zakat al fitr / fitrana 2027 amount and rules |
-| 17 | 17-last-ten-nights-of-ramadan.json | last-ten-nights-of-ramadan | last 10 nights of ramadan, itikaf |
-| 18 | 18-eid-al-fitr-sunnahs.json | eid-al-fitr-sunnahs | eid prayer method and sunnahs |
+| 17 ✅ 2 Jan | 17-last-ten-nights-of-ramadan.json | last-ten-nights-of-ramadan | last 10 nights of ramadan, itikaf |
+| 18 ✅ 2 Jan | 18-eid-al-fitr-sunnahs.json | eid-al-fitr-sunnahs | eid prayer method and sunnahs |
 | 19 | 19-six-fasts-of-shawwal.json | six-fasts-of-shawwal | 6 fasts of shawwal |
 | 20 | 20-surah-al-kahf-friday.json | surah-al-kahf-friday | surah kahf on friday benefits |
 
@@ -70,8 +70,8 @@ Ramadan 1448 is expected to begin 8 February 2027 (Umm al-Qura), subject to moon
 | R5 ✅ 28 Dec | r05-ramadan-timings-doha-2027.json | ramadan-timings-doha-2027 | Ramadan timings 2027 Doha Qatar, Sehri Iftar time Doha |
 | R6 ✅ 29 Dec | r06-ramadan-timings-dubai-2027.json | ramadan-timings-dubai-2027 | Ramadan timings 2027 Dubai UAE, Iftar time Dubai |
 | R7 ✅ 30 Dec | r07-ramadan-timings-pakistan-2027.json | ramadan-timings-pakistan-2027 | Ramzan timing 2027 Karachi Lahore Islamabad, Sehri o Iftar timing Pakistan |
-| R8 | r08-ramadan-timings-saudi-2027.json | ramadan-timings-saudi-2027 | Ramadan timings 2027 Riyadh Jeddah Makkah, Imsakiyah 2027 |
-| R9 | r09-ramadan-timings-uk-2027.json | ramadan-timings-uk-2027 | Ramadan timetable 2027 London Birmingham, UK Sehri Iftar times |
+| R8 ✅ 2 Jan | r08-ramadan-timings-saudi-2027.json | ramadan-timings-saudi-2027 | Ramadan timings 2027 Riyadh Jeddah Makkah, Imsakiyah 2027 |
+| R9 ✅ 2 Jan | r09-ramadan-timings-uk-2027.json | ramadan-timings-uk-2027 | Ramadan timetable 2027 London Birmingham, UK Sehri Iftar times |
 | R10 | r10-ramadan-preparation-checklist.json | ramadan-preparation-checklist | how to prepare for Ramadan, Ramadan checklist 2027 |
 | R11 | r11-intention-for-fasting.json | intention-for-fasting | niyyah for fasting, roza ki niyat, intention for Ramadan fast |
 | R12 | r12-what-to-eat-at-sehri.json | what-to-eat-at-sehri | best Sehri foods, healthy suhoor, what to eat at Sehri |
