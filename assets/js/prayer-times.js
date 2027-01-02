@@ -49,6 +49,13 @@
    * compute(date{y,m,d}, lat, lng, tzHours, opts) -> hours (local, decimal) for
    * fajr, sunrise, dhuhr, asr, sunset, maghrib, isha, midnight, lastThird
    */
+  var hijriMonth;
+  function inRamadan(d) {
+    try {
+      hijriMonth = hijriMonth || new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { month: 'numeric', timeZone: 'UTC' });
+      return parseInt(hijriMonth.format(new Date(Date.UTC(d.y, d.m - 1, d.d, 12))), 10) === 9;
+    } catch (e) { return false; }
+  }
   function compute(date, lat, lng, tz, opts) {
     var M = METHODS[opts.method] || METHODS.MWL;
     var jd = julian(date.y, date.m, date.d) - lng / (15 * 24);
@@ -80,7 +87,8 @@
     }
     var adj = tz - lng / 15;
     for (var k2 in t) t[k2] += adj;
-    if (isMin(M.isha)) t.isha = t.maghrib + num(M.isha) / 60;
+    // Umm al-Qura: Isha is two hours after Maghrib in Ramadan, not 90 minutes
+    if (isMin(M.isha)) t.isha = t.maghrib + (M === METHODS.Makkah && inRamadan(date) ? 120 : num(M.isha)) / 60;
     // high latitudes: keep Fajr/Isha within a portion of the night
     var night = fixHour(t.sunrise - t.sunset);
     var portion = function (angle) {
